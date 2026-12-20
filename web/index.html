@@ -42,7 +42,7 @@ h1{font:clamp(58px,10vw,112px)/.95 Georgia,serif;letter-spacing:.08em;font-weigh
 .bottom{display:none}
 @media(max-width:680px){
  .wrap{padding:0 20px}.head{height:62px}.headmeta{display:none}
- .hero{padding:clamp(65px,18vw,90px) 0 38px}
+ .hero{padding:clamp(50px,13vw,68px) 0 32px}
  h1{font-size:clamp(48px,13.8vw,76px);letter-spacing:.055em}
  .tagline{font-size:13px;line-height:1.75}.intro{font-size:14px}
  .metaLine{gap:9px 17px;margin-top:32px;font-size:9px}
@@ -55,6 +55,7 @@ h1{font:clamp(58px,10vw,112px)/.95 Georgia,serif;letter-spacing:.08em;font-weigh
  .bottom a:first-child{background:#d5b674;color:#19150e}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.lang-toggle{display:flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:999px;padding:3px}.lang-toggle button{border:0;background:transparent;color:var(--muted);font:inherit;font-size:10px;letter-spacing:.1em;padding:5px 8px;cursor:pointer;border-radius:999px}.lang-toggle button[aria-pressed="true"]{background:var(--gold);color:#171410}.lang-toggle button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -63,34 +64,51 @@ h1{font:clamp(58px,10vw,112px)/.95 Georgia,serif;letter-spacing:.08em;font-weigh
   <header class="head">
    <a class="brand" href="/" aria-label="Joy Eslava, inicio"><small>JOY</small>ESLAVA</a>
    <div class="headmeta">TEATRO · CLUB · MADRID</div>
-   <div class="lang" aria-label="Idioma disponible">ES　EN</div>
+   <div class="lang-toggle" role="group" aria-label="Language"><button type="button" data-home-lang="es" aria-pressed="true">ES</button><button type="button" data-home-lang="en" aria-pressed="false">EN</button></div>
   </header>
   <main>
    <section class="hero" aria-labelledby="home-title">
-    <div class="eyebrow">TEATRO ESLAVA · C/ DEL ARENAL, 11 · MADRID</div>
+    <div class="eyebrow" data-home-es="TEATRO ESLAVA · C/ DEL ARENAL, 11 · MADRID" data-home-en="TEATRO ESLAVA · CALLE DEL ARENAL, 11 · MADRID">TEATRO ESLAVA · C/ DEL ARENAL, 11 · MADRID</div>
     <h1 id="home-title">JOY ESLAVA</h1>
-    <div class="tagline">CUANDO TERMINA LA FUNCIÓN,<br>EMPIEZA LA FIESTA.</div>
-    <p class="intro">Un teatro histórico en pleno centro de Madrid que cada noche se convierte en club: reggaetón, latino y comercial entre palcos dorados.</p>
-    <a class="cta" href="joy-eslava-editable.html#eventos">PRÓXIMAS NOCHES <span aria-hidden="true">↗</span></a>
-    <div class="metaLine"><span><b>CLUB</b> · 00:00–06:00</span><span><b>METRO</b> · SOL</span><span><b>MESAS</b> · WHATSAPP</span></div>
+    <div class="tagline" data-home-es="CUANDO TERMINA LA FUNCIÓN,&lt;br&gt;EMPIEZA LA FIESTA." data-home-en="WHEN THE SHOW ENDS,&lt;br&gt;THE PARTY BEGINS.">CUANDO TERMINA LA FUNCIÓN,<br>EMPIEZA LA FIESTA.</div>
+    <p class="intro" data-home-es="Un teatro histórico en pleno centro de Madrid que cada noche se convierte en club: reggaetón, latino y comercial entre palcos dorados." data-home-en="A historic theatre in central Madrid that becomes a club every night: reggaeton, Latin and commercial hits beneath its golden balconies.">Un teatro histórico en pleno centro de Madrid que cada noche se convierte en club: reggaetón, latino y comercial entre palcos dorados.</p>
+    <a class="cta" href="agenda.html"><span data-home-es="PRÓXIMAS NOCHES" data-home-en="UPCOMING NIGHTS">PRÓXIMAS NOCHES</span><span aria-hidden="true">↗</span></a>
+    <div class="metaLine"><span><b data-home-es="CLUB" data-home-en="CLUB">CLUB</b> · 00:00–06:00</span><span><b data-home-es="METRO" data-home-en="METRO">METRO</b> · SOL</span><span><b data-home-es="MESAS" data-home-en="TABLES">MESAS</b> · WHATSAPP</span></div>
    </section>
    <nav class="routes" aria-label="Explorar Joy Eslava">
-    <a class="route" href="joy-eslava-editable.html#eventos">Agenda<small>EVENTOS · ENTRADAS</small></a>
-    <a class="route" href="joy-eslava-editable.html#radio">Radio Joy<small>LAS 5 EMISORAS</small></a>
-    <a class="route" href="joy-eslava-editable.html#sala">La sala<small>FOTOS · VÍDEOS</small></a>
-    <a class="route" href="joy-eslava-editable.html#vip">Mesas VIP<small>ZONAS · RESERVAS</small></a>
+    <a class="route" href="agenda.html"><span data-home-es="Agenda" data-home-en="What’s on">Agenda</span><small data-home-es="EVENTOS · ENTRADAS" data-home-en="EVENTS · TICKETS">EVENTOS · ENTRADAS</small></a>
+    <a class="route" href="radio.html"><span data-home-es="Radio Joy" data-home-en="Joy Radio">Radio Joy</span><small data-home-es="LAS 5 EMISORAS" data-home-en="FIVE STATIONS">LAS 5 EMISORAS</small></a>
+    <a class="route" href="sala.html"><span data-home-es="La sala" data-home-en="The venue">La sala</span><small data-home-es="FOTOS · VÍDEOS" data-home-en="PHOTOS · VIDEOS">FOTOS · VÍDEOS</small></a>
+    <a class="route" href="vip.html"><span data-home-es="Mesas VIP" data-home-en="VIP tables">Mesas VIP</span><small data-home-es="ZONAS · RESERVAS" data-home-en="AREAS · BOOKINGS">ZONAS · RESERVAS</small></a>
    </nav>
    <section class="next" aria-label="Más información">
-    <div><h2>La noche empieza aquí.</h2><p>Agenda, sala, radio, reservas e información práctica: entra directo a lo que estás buscando.</p></div>
-    <a href="joy-eslava-editable.html#faq">INFORMACIÓN PRÁCTICA ↗</a>
+    <div><h2 data-home-es="La noche empieza aquí." data-home-en="Your night starts here.">La noche empieza aquí.</h2><p data-home-es="Agenda, sala, radio, reservas e información práctica: entra directo a lo que estás buscando." data-home-en="Events, the venue, radio, bookings and useful details: go straight to what you need.">Agenda, sala, radio, reservas e información práctica: entra directo a lo que estás buscando.</p></div>
+    <a href="joy-eslava-editable.html#faq" data-home-es="INFORMACIÓN PRÁCTICA ↗" data-home-en="PRACTICAL INFORMATION ↗">INFORMACIÓN PRÁCTICA ↗</a>
    </section>
   </main>
   <footer class="end">JOY ESLAVA · TEATRO ESLAVA · MADRID</footer>
  </div>
 </div>
 <nav class="bottom" aria-label="Accesos rápidos">
- <a href="joy-eslava-editable.html#eventos">AGENDA</a>
+ <a href="agenda.html" data-home-es="AGENDA" data-home-en="WHAT’S ON">AGENDA</a>
  <a href="https://wa.me/34658275490" target="_blank" rel="noopener noreferrer">MESAS · WHATSAPP</a>
 </nav>
+<script>
+(function(){
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('[data-home-lang]'));
+  function setLang(lang){
+    lang = lang === 'en' ? 'en' : 'es';
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-home-es][data-home-en]').forEach(function(el){
+      el.innerHTML = lang === 'en' ? el.getAttribute('data-home-en').replace(/&lt;br&gt;/g,'<br>') : el.getAttribute('data-home-es').replace(/&lt;br&gt;/g,'<br>');
+    });
+    buttons.forEach(function(button){button.setAttribute('aria-pressed',button.getAttribute('data-home-lang')===lang?'true':'false');});
+    try{localStorage.setItem('je-lang',lang);}catch(e){}
+  }
+  buttons.forEach(function(button){button.addEventListener('click',function(){setLang(button.getAttribute('data-home-lang'));});});
+  var saved='es';try{saved=localStorage.getItem('je-lang')==='en'?'en':'es';}catch(e){}
+  setLang(saved);
+})();
+</script>
 </body>
 </html>
