@@ -24,3 +24,11 @@ Se comprobó estáticamente que las funciones están en el HTML unido y que la n
 - Para un hosting estático se debe publicar la carpeta `web/` completa, incluidos sus medios; no solo el HTML.
 
 La exportación original de `web-real-bloques/` permanece intacta. Esta versión ligera está en una rama de revisión y aún no se ha conectado ni publicado en Netlify.
+
+
+## Preparación de hosting propio
+
+- `netlify.toml` sirve la carpeta `web/` y dirige la raíz a `joy-eslava-editable.html`; no ejecuta compilación ni publica por sí solo.
+- `web/_headers` ahora coincide con los servicios que usa esta V1 (scripts/estilos inline, CDN, fuentes, tiles, Spotify/YouTube y mapa) y conserva las cabeceras de protección.
+- Queda un clip de audio de unos 250 KB y las imágenes incrustados en el HTML; una segunda pasada puede aligerarlos. El ahorro principal ya aplicado corresponde a los ocho vídeos de la galería.
+- No se ha conectado una cuenta Netlify, publicado allí ni cambiado la dirección pública de Muse.
