@@ -1,0 +1,128 @@
+[
+  {
+    "date": "2026-12-20",
+    "name": "Million Dollar Retro",
+    "session": "tardeo",
+    "time": "17:00-23:00",
+    "code": "0E7P",
+    "url": "https://site.fourvenues.com/es/andresfbgo/events/0E7P",
+    "primary": false
+  },
+  {
+    "date": "2026-12-20",
+    "name": "Domingo La Beata",
+    "session": "beata",
+    "time": "23:00-05:30",
+    "code": "AQ4E",
+    "url": "https://site.fourvenues.com/es/andresfbgo/events/AQ4E",
+    "primary": false
+  },
+  {
+    "date": "2026-12-22",
+    "name": "Martes Joy",
+    "session": "joy",
+    "time": "00:00-06:00",
+    "code": "AH3U",
+    "url": "https://site.fourvenues.com/es/andresfbgo/events/AH3U",
+    "primary": false
+  },
+  {
+    "date": "2026-12-23",
+    "name": "Miércoles La Beata",
+    "session": "beata",
+    "time": "00:00-06:00",
+    "code": "NR5C",
+    "url": "https://site.fourvenues.com/es/andresfbgo/events/NR5C",
+    "primary": false
+  },
+  {
+    "date": "2026-12-24",
+    "name": "Nochebuena",
+    "session": "especial",
+    "time": "01:00-05:30",
+    "code": "J069",
+    "url": "https://site.fourvenues.com/es/andresfbgo/events/J069",
+    "primary": false
+  },
+  {
+    "date": "2026-12-25",
+    "name": "Tardeo Navidad",
+    "session": "tardeo",
+    "time": "17:00-23:00",
+    "code": "E1DC",
+    "url": "https://site.fourvenues.com/es/andresfbgo/events/E1DC",
+    "primary": false
+  },
+  {
+    "date": "2026-12-25",
+    "name": "Viernes Joy",
+    "session": "joy",
+    "time": "00:00-06:00",
+    "code": "6ETF",
+    "url": "https://site.fourvenues.com/es/andresfbgo/events/6ETF",
+    "primary": false
+  },
+  {
+    "date": "2026-12-25",
+    "name": "BellaqueoLab",
+    "session": "bellaqueo",
+    "time": "00:00-06:00",
+    "code": "UNG9",
+    "url": "https://site.fourvenues.com/es/andresfbgo/events/UNG9",
+    "primary": false
+  },
+  {
+    "date": "2026-12-26",
+    "name": "Latido Latino",
+    "session": "latido",
+    "time": "00:00-06:00",
+    "code": "87CQ",
+    "url": "https://site.fourvenues.com/es/andresfbgo/events/87CQ",
+    "primary": false
+  },
+  {
+    "date": "2026-12-30",
+    "name": "Miércoles Joy",
+    "session": "joy",
+    "time": "00:00-06:00",
+    "code": "QXVH",
+    "url": "https://site.fourvenues.com/es/andresfbgo/events/QXVH",
+    "primary": false
+  },
+  {
+    "date": "2026-12-31",
+    "name": "Nochevieja BellaqueoLab",
+    "session": "especial",
+    "time": "01:00-07:00",
+    "code": "O5OS",
+    "url": "https://site.fourvenues.com/es/andresfbgo/events/O5OS",
+    "primary": true
+  },
+  {
+    "date": "2026-12-31",
+    "name": "Nochevieja",
+    "session": "especial",
+    "time": "01:00-07:00",
+    "code": "VSI9",
+    "url": "https://site.fourvenues.com/es/andresfbgo/events/VSI9",
+    "primary": false
+  },
+  {
+    "date": "2027-01-01",
+    "name": "Año Nuevo",
+    "session": "especial",
+    "time": "00:00-06:00",
+    "code": "8MYT",
+    "url": "https://site.fourvenues.com/es/andresfbgo/events/8MYT",
+    "primary": false
+  },
+  {
+    "date": "2027-01-07",
+    "name": "Jueves Joy",
+    "session": "joy",
+    "time": "00:00-06:00",
+    "code": "KKB1",
+    "url": "https://site.fourvenues.com/es/andresfbgo/events/KKB1",
+    "primary": false
+  }
+]

@@ -1,0 +1,400 @@
+[
+  {
+    "id": 1,
+    "keywords": [
+      "hola"
+    ],
+    "answer": "Hola. ¿Entradas, lista o mesa VIP?"
+  },
+  {
+    "id": 2,
+    "keywords": [
+      "entrada",
+      "ticket"
+    ],
+    "answer": "Entradas en la ficha de cada noche en la agenda."
+  },
+  {
+    "id": 3,
+    "keywords": [
+      "lista"
+    ],
+    "answer": "Lista gratis todos los días excepto días excepcionales."
+  },
+  {
+    "id": 4,
+    "keywords": [
+      "mesa",
+      "vip",
+      "reservado"
+    ],
+    "answer": "Mesas por WhatsApp 658 275 490."
+  },
+  {
+    "id": 5,
+    "keywords": [
+      "precio copa",
+      "copa"
+    ],
+    "answer": "Copa básica 14 €."
+  },
+  {
+    "id": 6,
+    "keywords": [
+      "refresco",
+      "agua"
+    ],
+    "answer": "Refresco/agua 8 €."
+  },
+  {
+    "id": 7,
+    "keywords": [
+      "red bull"
+    ],
+    "answer": "Suplemento Red Bull 1 €."
+  },
+  {
+    "id": 8,
+    "keywords": [
+      "ropero"
+    ],
+    "answer": "Ropero 3 €, tarjeta y efectivo."
+  },
+  {
+    "id": 9,
+    "keywords": [
+      "dress",
+      "ropa",
+      "vestir"
+    ],
+    "answer": "Formal/elegante: no shorts, rotos, chándal, deportivo ni zapatillas de correr."
+  },
+  {
+    "id": 10,
+    "keywords": [
+      "edad"
+    ],
+    "answer": "Confírmala por WhatsApp 658 275 490."
+  },
+  {
+    "id": 11,
+    "keywords": [
+      "donde",
+      "dirección",
+      "llegar"
+    ],
+    "answer": "C/ del Arenal 11, Madrid. Metro Sol."
+  },
+  {
+    "id": 12,
+    "keywords": [
+      "parking"
+    ],
+    "answer": "Parking Plaza de las Descalzas."
+  },
+  {
+    "id": 13,
+    "keywords": [
+      "horario",
+      "abre",
+      "cierra"
+    ],
+    "answer": "Club 00:00-06:00 tras el teatro."
+  },
+  {
+    "id": 14,
+    "keywords": [
+      "nochebuena"
+    ],
+    "answer": "24 dic 01:00-05:30."
+  },
+  {
+    "id": 15,
+    "keywords": [
+      "nochevieja"
+    ],
+    "answer": "31 dic 01:00-07:00. Entradas en la ficha principal de la agenda."
+  },
+  {
+    "id": 16,
+    "keywords": [
+      "domingo"
+    ],
+    "answer": "Domingos según agenda publicada."
+  },
+  {
+    "id": 17,
+    "keywords": [
+      "bellaqueo"
+    ],
+    "answer": "Viernes BellaqueoLab."
+  },
+  {
+    "id": 18,
+    "keywords": [
+      "latido"
+    ],
+    "answer": "Sábados Latido Latino."
+  },
+  {
+    "id": 19,
+    "keywords": [
+      "beata"
+    ],
+    "answer": "La Beata, tecnohouse."
+  },
+  {
+    "id": 20,
+    "keywords": [
+      "cocoteo"
+    ],
+    "answer": "Cocoteo FM en Radio Joy."
+  },
+  {
+    "id": 21,
+    "keywords": [
+      "radio",
+      "música",
+      "canción"
+    ],
+    "answer": "Radio Joy en esta web, con Spotify."
+  },
+  {
+    "id": 22,
+    "keywords": [
+      "botella"
+    ],
+    "answer": "Carta de botellas en la web; reserva por WhatsApp."
+  },
+  {
+    "id": 23,
+    "keywords": [
+      "cumpleaños"
+    ],
+    "answer": "Escríbenos por WhatsApp 658 275 490."
+  },
+  {
+    "id": 24,
+    "keywords": [
+      "grupo"
+    ],
+    "answer": "Grupos por WhatsApp 658 275 490."
+  },
+  {
+    "id": 25,
+    "keywords": [
+      "whatsapp",
+      "teléfono",
+      "contacto"
+    ],
+    "answer": "WhatsApp 658 275 490."
+  },
+  {
+    "id": 26,
+    "keywords": [
+      "instagram"
+    ],
+    "answer": "@joyeslavareservas"
+  },
+  {
+    "id": 27,
+    "keywords": [
+      "gracias"
+    ],
+    "answer": "A ti. Nos vemos en Joy Eslava."
+  },
+  {
+    "id": 28,
+    "keywords": [
+      "mapa",
+      "plano"
+    ],
+    "answer": "Mapa de mesas en la web: 54 mesas orientativas."
+  },
+  {
+    "id": 29,
+    "keywords": [
+      "palco"
+    ],
+    "answer": "Palcos Planta 1 y 2; reserva por WhatsApp."
+  },
+  {
+    "id": 30,
+    "keywords": [
+      "escenario"
+    ],
+    "answer": "Mesas de escenario por WhatsApp."
+  },
+  {
+    "id": 31,
+    "keywords": [
+      "pago",
+      "tarjeta",
+      "efectivo"
+    ],
+    "answer": "Ropero tarjeta y efectivo; resto confírmalo en sala."
+  },
+  {
+    "id": 32,
+    "keywords": [
+      "chupito"
+    ],
+    "answer": "Chupitos 8/14 €."
+  },
+  {
+    "id": 33,
+    "keywords": [
+      "shisha"
+    ],
+    "answer": "Shishas 50 €."
+  },
+  {
+    "id": 34,
+    "keywords": [
+      "combinado"
+    ],
+    "answer": "Nacional 14, Reserva 18, Gran Reserva 28, Extra Premium 48 €."
+  },
+  {
+    "id": 35,
+    "keywords": [
+      "teatro"
+    ],
+    "answer": "Teatro Eslava, C/ Arenal 11."
+  },
+  {
+    "id": 36,
+    "keywords": [
+      "sol"
+    ],
+    "answer": "Metro Sol."
+  },
+  {
+    "id": 37,
+    "keywords": [
+      "taquilla"
+    ],
+    "answer": "Anticipada/lista mejor que taquilla."
+  },
+  {
+    "id": 38,
+    "keywords": [
+      "anticipada"
+    ],
+    "answer": "Compra anticipada en la ficha de la noche."
+  },
+  {
+    "id": 39,
+    "keywords": [
+      "hoy"
+    ],
+    "answer": "Mira la próxima noche en la agenda."
+  },
+  {
+    "id": 40,
+    "keywords": [
+      "mañana"
+    ],
+    "answer": "Mira la agenda por fecha."
+  },
+  {
+    "id": 41,
+    "keywords": [
+      "viernes"
+    ],
+    "answer": "Viernes BellaqueoLab."
+  },
+  {
+    "id": 42,
+    "keywords": [
+      "sábado"
+    ],
+    "answer": "Sábado Latido Latino."
+  },
+  {
+    "id": 43,
+    "keywords": [
+      "miércoles"
+    ],
+    "answer": "Miércoles La Beata según agenda."
+  },
+  {
+    "id": 44,
+    "keywords": [
+      "jueves"
+    ],
+    "answer": "Jueves según agenda."
+  },
+  {
+    "id": 45,
+    "keywords": [
+      "foto",
+      "vídeo"
+    ],
+    "answer": "Apartado Vídeos y Fotos en la web."
+  },
+  {
+    "id": 46,
+    "keywords": [
+      "ayuda"
+    ],
+    "answer": "Dime qué necesitas: entradas, lista o mesa."
+  },
+  {
+    "id": 47,
+    "keywords": [
+      "cancelar"
+    ],
+    "answer": "Gestiona tu compra en Fourvenues o WhatsApp."
+  },
+  {
+    "id": 48,
+    "keywords": [
+      "cambiar"
+    ],
+    "answer": "Escríbenos por WhatsApp."
+  },
+  {
+    "id": 49,
+    "keywords": [
+      "reembolso"
+    ],
+    "answer": "Condiciones en Fourvenues."
+  },
+  {
+    "id": 50,
+    "keywords": [
+      "objetos perdidos"
+    ],
+    "answer": "WhatsApp 658 275 490."
+  },
+  {
+    "id": 51,
+    "keywords": [
+      "seguridad"
+    ],
+    "answer": "Personal de sala en puerta."
+  },
+  {
+    "id": 52,
+    "keywords": [
+      "accesibilidad"
+    ],
+    "answer": "Confírmalo por WhatsApp."
+  },
+  {
+    "id": 53,
+    "keywords": [
+      "idioma",
+      "english"
+    ],
+    "answer": "Use the ES/EN toggle."
+  },
+  {
+    "id": 54,
+    "keywords": [
+      "adios"
+    ],
+    "answer": "Hasta luego."
+  }
+]

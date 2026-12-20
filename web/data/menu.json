@@ -1,0 +1,47 @@
+{
+  "combinados": [
+    {
+      "name": "Nacional",
+      "price": 14
+    },
+    {
+      "name": "Reserva",
+      "price": 18
+    },
+    {
+      "name": "Gran Reserva",
+      "price": 28
+    },
+    {
+      "name": "Extra Premium",
+      "price": 48
+    }
+  ],
+  "otros": [
+    {
+      "name": "Copa básica",
+      "price": 14
+    },
+    {
+      "name": "Refresco/agua",
+      "price": 8
+    },
+    {
+      "name": "Suplemento Red Bull",
+      "price": 1
+    },
+    {
+      "name": "Ropero",
+      "price": 3
+    },
+    {
+      "name": "Chupito",
+      "price": "8/14"
+    },
+    {
+      "name": "Shisha",
+      "price": 50
+    }
+  ],
+  "nota": "Carta completa 74 referencias: ver README raíz. Sin precios de entradas ni mesas."
+}

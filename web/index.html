@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Joy Eslava — Teatro Eslava Madrid | Entradas, Listas y Mesas VIP</title>
+<meta name="description" content="Joy Eslava, Teatro Eslava, C/ del Arenal 11, Madrid. Entradas anticipadas, listas y mesas VIP.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; frame-src https://open.spotify.com https://www.google.com; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#inicio">JOY <span>ESLAVA</span></a>
+  <nav>
+    <a href="#agenda" data-i18n="agenda">Agenda</a><a href="#radio">Radio Joy</a>
+    <a href="#videos" data-i18n="videos">Vídeos</a><a href="#vip">VIP</a>
+    <a href="#mapa" data-i18n="map">Mapa</a><a href="#carta" data-i18n="menu">Carta</a>
+    <a href="#llegar" data-i18n="arrive">Cómo llegar</a>
+  </nav>
+  <button id="langToggle" type="button">EN</button>
+</header>
+<main id="inicio">
+  <section class="hero">
+    <p class="kicker">Teatro Eslava · Madrid · Metro Sol</p>
+    <h1>JOY ESLAVA</h1>
+    <p data-i18n="hero">Un teatro de verdad. La fiesta no termina.</p>
+    <p id="countdown" aria-live="polite"></p>
+    <div class="cta">
+      <a class="btn gold" href="#agenda" data-i18n="tickets">Entradas aquí</a>
+      <a class="btn" href="https://wa.me/34658275490" target="_blank" rel="noopener noreferrer" data-i18n="tables">Mesas por WhatsApp</a>
+    </div>
+  </section>
+
+  <section id="agenda">
+    <h2 data-i18n="agendaTitle">Próximas noches</h2>
+    <div id="filters" role="group" aria-label="Filtros por sesión"></div>
+    <div id="events" class="grid"></div>
+    <p class="note" data-i18n="agendaNote">Sin precios en la web: cada botón lleva a la ficha de esa noche.</p>
+  </section>
+
+  <section id="radio">
+    <h2>Radio Joy</h2>
+    <p data-i18n="radioNote">Emisora funcional estilo dial GTA. Spotify fino, como «Pa' que retozen».</p>
+    <div class="dial">
+      <button id="prevStation" type="button">L1</button>
+      <div id="stationName" class="station"></div>
+      <button id="nextStation" type="button">R1</button>
+      <button id="radioOff" type="button" data-i18n="off">Apagar</button>
+    </div>
+    <ul id="trackList"></ul>
+    <div id="player"></div>
+    <form id="addTrack">
+      <input name="title" required placeholder="Título" autocomplete="off">
+      <input name="artist" required placeholder="Artista" autocomplete="off">
+      <input name="spotify" required placeholder="Enlace o URI de Spotify" autocomplete="off">
+      <button type="submit" data-i18n="add">Añadir</button>
+    </form>
+    <p class="note" data-i18n="localNote">Las canciones añadidas se guardan en tu navegador (localStorage).</p>
+  </section>
+
+  <section id="videos">
+    <h2 data-i18n="videos">Vídeos</h2>
+    <div id="videoGrid" class="grid"></div>
+    <p class="note">Assets de vídeo: ver assets/README.md (no incluidos en el repo).</p>
+  </section>
+
+  <section id="vip">
+    <h2>VIP en 4 pasos</h2>
+    <ol>
+      <li data-i18n="vip1">Elige noche en la agenda.</li>
+      <li data-i18n="vip2">Escríbenos por WhatsApp 658 275 490.</li>
+      <li data-i18n="vip3">Confirma personas y zona: pista, palcos o escenario.</li>
+      <li data-i18n="vip4">Llega con tu grupo y entra sin taquilla.</li>
+    </ol>
+    <button id="copyVip" type="button" data-i18n="copyVip">Copiar solicitud VIP</button>
+    <button id="sharePlan" type="button" data-i18n="share">Compartir plan al grupo</button>
+    <p id="copyFeedback" aria-live="polite"></p>
+  </section>
+
+  <section id="mapa">
+    <h2 data-i18n="mapTitle">Mapa de la sala</h2>
+    <p data-i18n="mapNote">54 mesas orientativas: pista/escenario, palcos Planta 1 (1xx) y Planta 2 (2xx).</p>
+    <div id="tableMap" class="tables" aria-label="Mapa 2D de mesas"></div>
+    <canvas id="room3d" width="720" height="360" aria-label="Vista 3D esquemática de la sala"></canvas>
+  </section>
+
+  <section id="carta">
+    <h2 data-i18n="menu">Carta</h2>
+    <div id="menuList"></div>
+  </section>
+
+  <section id="llegar">
+    <h2 data-i18n="arrive">Cómo llegar</h2>
+    <p>C/ del Arenal 11, Madrid · Metro Sol · Parking Plaza de las Descalzas</p>
+    <button id="loadMap" type="button" data-i18n="loadMap">Cargar mapa</button>
+    <div id="mapSlot"></div>
+  </section>
+
+  <section id="faq">
+    <h2>FAQ</h2>
+    <details><summary data-i18n="qList">¿Lista gratis?</summary><p data-i18n="aList">Todos los días excepto días excepcionales/especiales.</p></details>
+    <details><summary data-i18n="qDress">¿Dress code?</summary><p data-i18n="aDress">Formal/elegante. No shorts, rotos, chándal, deportivo ni zapatillas de correr.</p></details>
+    <details><summary data-i18n="qAge">¿Edad mínima?</summary><p data-i18n="aAge">Confírmala por WhatsApp 658 275 490.</p></details>
+  </section>
+</main>
+<footer>
+  <p>Joy Eslava · @joyeslavareservas · WhatsApp 658 275 490 · joyeslavareservas@gmail.com</p>
+  <p>TICKETS · site.fourvenues.com/es/andresfbgo</p>
+</footer>
+<button id="chatOpen" type="button" data-i18n="help">Ayuda</button>
+<section id="chat" hidden aria-label="Chat de ayuda">
+  <div id="chatLog"></div>
+  <form id="chatForm"><input id="chatInput" autocomplete="off" placeholder="Pregunta…"><button type="submit">→</button></form>
+</section>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
