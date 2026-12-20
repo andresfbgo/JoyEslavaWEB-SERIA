@@ -32,3 +32,11 @@ La exportación original de `web-real-bloques/` permanece intacta. Esta versión
 - `web/_headers` ahora coincide con los servicios que usa esta V1 (scripts/estilos inline, CDN, fuentes, tiles, Spotify/YouTube y mapa) y conserva las cabeceras de protección.
 - Queda un clip de audio de unos 250 KB y las imágenes incrustados en el HTML; una segunda pasada puede aligerarlos. El ahorro principal ya aplicado corresponde a los ocho vídeos de la galería.
 - No se ha conectado una cuenta Netlify, publicado allí ni cambiado la dirección pública de Muse.
+
+
+## Primera pasada visual
+
+- Se añadió `web/assets/css/joy-editorial-refine.css`, enlazada desde la copia de trabajo HTML.
+- La agenda usa filas editoriales horizontales y las zonas/pasos VIP eliminan paneles cuadrados; se compactan en móvil para reducir desplazamiento.
+- Se retiró `web/assets/media/video-02.mp4.txt`, duplicado completo no referenciado por el reproductor.
+- La rama se mantiene como borrador para revisión. La publicación y la comprobación en dispositivos reales quedan pendientes.
