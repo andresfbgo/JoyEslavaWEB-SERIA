@@ -14,3 +14,13 @@ La fuente editable unida está en `web/joy-eslava-editable.html`. Se generó con
 ## Revisión
 
 Se comprobó estáticamente que las funciones están en el HTML unido y que la nueva copia quedó subida a esta rama. No se publicó en Muse ni se alteraron los bloques fuente. Queda pendiente comprobar reproducción real en navegadores, sobre todo Safari móvil y los embeds de Spotify/YouTube, antes de integrar o republicar.
+
+
+## Aligerado del HTML para móvil
+
+- La copia unida bajó de 31.046.489 a 9.289.235 caracteres al sacar los ocho MP4 incrustados (unos 21,8 MB de Base64) del documento.
+- Los ocho vídeos están en `web/assets/media/video-*.txt`. Los fragmentos se piden y unen solo cuando se pulsa reproducir; se mantienen los pósteres y la liberación de Blob URL.
+- La página sigue teniendo imágenes Base64 incrustadas. Se pueden optimizar después como segunda pasada, con especial cuidado para el hero, la radio, la galería y las previsualizaciones.
+- Para un hosting estático se debe publicar la carpeta `web/` completa, incluidos sus medios; no solo el HTML.
+
+La exportación original de `web-real-bloques/` permanece intacta. Esta versión ligera está en una rama de revisión y aún no se ha conectado ni publicado en Netlify.
