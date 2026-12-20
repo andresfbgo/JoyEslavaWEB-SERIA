@@ -40,3 +40,5 @@ La exportación original de `web-real-bloques/` permanece intacta. Esta versión
 - La agenda usa filas editoriales horizontales y las zonas/pasos VIP eliminan paneles cuadrados; se compactan en móvil para reducir desplazamiento.
 - Se retiró `web/assets/media/video-02.mp4.txt`, duplicado completo no referenciado por el reproductor.
 - La rama se mantiene como borrador para revisión. La publicación y la comprobación en dispositivos reales quedan pendientes.
+
+- La raíz de Netlify sirve ahora `web/index.html`: portada con degradado, CTA y cuatro accesos a agenda, radio, sala y VIP. Los accesos apuntan por ahora a las secciones reales de la página completa `joy-eslava-editable.html`; no se ha duplicado la radio ni inventado contenido.
