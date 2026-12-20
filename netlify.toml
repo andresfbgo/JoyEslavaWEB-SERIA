@@ -1,14 +1,2 @@
 [build]
   publish = "web"
-
-[[redirects]]
-  from = "/"
-  to = "/joy-eslava-editable.html"
-  status = 200
-  force = true
-
-[[redirects]]
-  from = "/index.html"
-  to = "/joy-eslava-editable.html"
-  status = 301
-  force = true
