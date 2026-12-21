@@ -8,3 +8,9 @@
 - Se añadieron 13 recomendaciones editoriales de Spotify, repartidas entre las cinco emisoras y diferenciadas de los temas identificados en sesiones.
 - Se incorporan una sola vez a las listas locales existentes; borrar una sugerencia no la vuelve a añadir en visitas posteriores.
 - Se rellenó La Ola con cinco clásicos de synth-pop y pop de los 80.
+
+## 2026-12-21 — Radio Joy móvil y Netlify
+- Ajustes responsive de navegación entre emisoras, área táctil y controles del reproductor.
+- Se documentaron validación de enlaces Spotify, migración local por lotes y 13 canciones nuevas.
+- Primera publicación de la web modular editada mediante Netlify Drop; proyecto privado, despliegue manual.
+- Informe técnico detallado: `docs/actualizacion-radio-joy-netlify-2026-12-21.md`.
