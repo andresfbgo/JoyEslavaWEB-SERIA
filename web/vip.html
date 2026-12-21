@@ -1877,7 +1877,8 @@
 .inner-lang button{border:0;border-radius:999px;background:transparent;color:var(--muted);padding:.35rem .55rem;font:inherit;font-size:.68rem;cursor:pointer}
 .inner-lang button[aria-pressed=true]{background:var(--gold);color:#171410}
 @media(max-width:680px){.inner-head-in{padding:.55rem 1rem;min-height:58px}.inner-nav{gap:.65rem}.inner-nav a:not([aria-current=page]){display:none}.inner-lang button{padding:.3rem .45rem}.inner-nav a[aria-current=page]{display:block}}
-</style></head>
+</style><link rel="stylesheet" href="assets/css/joy-editorial-refine.css?v=1">
+</head>
 <body><header class="inner-head"><div class="inner-head-in"><a class="inner-brand" href="index.html">JOY <span>ESLAVA</span></a><nav class="inner-nav" aria-label="Navegación principal"><a href="agenda.html" >Agenda</a><a href="radio.html" >Radio Joy</a><a href="sala.html" >La sala</a><a href="vip.html" aria-current="page">Mesas VIP</a></nav><div class="inner-lang lang-toggle" role="group" aria-label="Idioma / Language"><button type="button" data-set-lang="es" aria-pressed="true">ES</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button></div></div></header><main><section id="vip">
     <div class="wrap">
       <div class="sec-head">
@@ -3473,6 +3474,85 @@
   });
 })();
 </script><script>
+(function(){
+  /* Hero: próxima noche real desde la agenda viva (ya sin noches pasadas).
+     Entradas a su ficha de Fourvenues y mesa por WhatsApp con esa sesión.
+     Nochebuena/Nochevieja: sin lista gratis y sin precios. La cuenta
+     atrás superior sigue siendo la única (no se duplica aquí). */
+  var cards=[].slice.call(document.querySelectorAll('#eventGrid .card'));
+  var heroNext=document.getElementById('heroNext'), heroTickets=document.getElementById('heroTickets'), heroWa=document.getElementById('heroWa');
+  function escH(t){return String(t==null?'':t).replace(/[&<>"]/g,function(ch){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch];});}
+  if(cards.length && heroNext){
+    var c=cards[0], h=c.querySelector('h3'), t=c.querySelector('.card-time');
+    var iso=c.getAttribute('data-date')||'', d=iso.split('-');
+    var title=h?h.textContent.trim():'Joy Eslava';
+    var when='';
+    if(d.length===3){
+      var dt=new Date(+d[0],+d[1]-1,+d[2]);
+      when=dt.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
+      when=when.charAt(0).toUpperCase()+when.slice(1);
+    }
+    var hora=t?t.textContent.replace(/\s+/g,' ').trim():'';
+    var especial=(iso==='2026-12-24'||iso==='2026-12-31');
+    var hoy=new Date(); hoy=new Date(hoy.getFullYear(),hoy.getMonth(),hoy.getDate());
+    var esHoy=d.length===3 && new Date(+d[0],+d[1]-1,+d[2]).getTime()===hoy.getTime();
+    var esTardeo=/^(1[0-9]|20):/.test(hora);
+    heroNext.innerHTML='<span class="hn-k">'+(esHoy?(esTardeo?'Hoy':'Esta noche'):'Próxima noche')+'</span>'+
+      '<span class="hn-t">'+escH(title)+'</span>'+
+      '<span class="hn-m">'+escH(when)+(hora?' · '+escH(hora):'')+' · C/ del Arenal, 11</span>'+
+      (especial?'<span class="hn-note">Noche especial: sin lista gratis. Entradas anticipadas y reservados.</span>':'');
+    heroNext.hidden=false;
+    var links=c.querySelectorAll('.card-actions a');
+    if(links[0] && heroTickets) heroTickets.href=links[0].href;
+    if(links[0]) document.querySelectorAll('[data-fv-next]').forEach(function(a){ a.href=links[0].href; });
+    if(links[1] && heroWa) heroWa.href=links[1].href;
+  } else if(heroNext){
+    heroNext.innerHTML='<span class="hn-k">Agenda</span><span class="hn-t">Próximas noches en Fourvenues</span>'+
+      '<span class="hn-m">Las sesiones se publican en la ficha de cada noche; las mesas se cierran por WhatsApp.</span>';
+    heroNext.hidden=false;
+  }
+  /* Chat de ayuda desde el menú móvil: cierra el drawer y abre el chat */
+  var faqChat=document.getElementById('faqChatBtn');
+  if(faqChat) faqChat.addEventListener('click',function(){
+    var fab2=document.getElementById('chatFab'); if(fab2) fab2.click();
+  });
+  var drawerChat=document.getElementById('drawerChatBtn');
+  if(drawerChat) drawerChat.addEventListener('click',function(){
+    var drawer=document.getElementById('drawer');
+    if(drawer){drawer.classList.remove('open');drawer.setAttribute('aria-hidden','true');}
+    document.body.classList.remove('no-scroll');
+    var mb=document.getElementById('menuBtn'); if(mb) mb.setAttribute('aria-expanded','false');
+    var fab=document.getElementById('chatFab'); if(fab) fab.click();
+  });
+  /* Selector de zona VIP: ficha previa al contacto, sin precios */
+  var zp=document.getElementById('zonePicker');
+  if(zp){
+    var zone='Pista', extras=[];
+    var ficha=document.getElementById('zpFicha'), wa=document.getElementById('zpWa'), people=document.getElementById('zpPeople');
+    var incluye={'Escenario':'Junto a la cabina y el escenario, en el centro de todo.','Pista':'A pie de pista, rodeada de ambiente: sales de tu mesa y ya estás bailando.','Palcos Planta 1':'Balconada dorada de Planta 1 (códigos 1xx), vista directa a pista y escenario.','Palcos Planta 2':'Balconada superior de Planta 2 (códigos 2xx), la vista más amplia de la sala.','Anfiteatro':'Plantas altas del teatro, espacio propio para grupos y celebraciones.'};
+    function render(){
+      ficha.innerHTML='<b>'+zone+'</b> · '+people.value+' personas'+(extras.length?' · Extras: '+extras.join(', '):'')+
+        '<ul><li>'+incluye[zone]+'</li><li>Zona propia con consumo en botellas y consumiciones de la carta; al reservar te detallamos qué incluye tu mesa.</li>'+
+        '<li>Acceso preferente a nombre de la reserva, con DNI o pasaporte físico.</li>'+
+        '<li>Señal, hora límite y cancelación: confirmados por escrito antes de pagar.</li></ul>';
+      var msg='Hola, quiero una mesa en Joy Eslava. Zona: '+zone+'. Somos '+people.value+' personas.'+(extras.length?' Extras: '+extras.join(', ')+'.':'')+' Fecha: __.';
+      wa.href='https://wa.me/34658275490?text='+encodeURIComponent(msg);
+    }
+    zp.querySelectorAll('[data-zone]').forEach(function(b){b.addEventListener('click',function(){
+      zp.querySelectorAll('[data-zone]').forEach(function(x){x.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true'); zone=b.getAttribute('data-zone'); render();});});
+    zp.querySelectorAll('[data-extra]').forEach(function(b){b.addEventListener('click',function(){
+      var on=b.getAttribute('aria-pressed')!=='true'; b.setAttribute('aria-pressed',on?'true':'false');
+      var e=b.getAttribute('data-extra');
+      extras=on?extras.concat(e):extras.filter(function(x){return x!==e}); render();});});
+    people.addEventListener('change',render); render();
+  }
+  /* Enlaces legales del pie abren su desplegable */
+  document.querySelectorAll('a[href^="#aviso-legal"],a[href^="#privacidad"],a[href^="#condiciones"]').forEach(function(a){
+    a.addEventListener('click',function(){var d=document.querySelector(a.getAttribute('href'));if(d&&d.tagName==='DETAILS')d.open=true;});});
+})();
+</script>
+<script>
 (function(){
   "use strict";
   /* ===== ES/EN global: un solo texto por apartado, cambia con el botón ===== */
