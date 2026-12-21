@@ -2,116 +2,123 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Joy Eslava — Teatro Eslava Madrid | Entradas, Listas y Mesas VIP</title>
-<meta name="description" content="Joy Eslava, Teatro Eslava, C/ del Arenal 11, Madrid. Entradas anticipadas, listas y mesas VIP.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; frame-src https://open.spotify.com https://www.google.com; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'">
-<link rel="stylesheet" href="css/main.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#090909">
+<title>Joy Eslava — Teatro Eslava Madrid</title>
+<meta name="description" content="Descubre las próximas noches, la sala, la radio Joy y las mesas VIP del Teatro Eslava, en C/ del Arenal 11, Madrid.">
+<style>
+:root{color-scheme:dark;--ivory:#eee7dc;--muted:#b2aa9e;--gold:#d5b674;--line:#ffffff28;--bg:#090909}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ivory);font:15px/1.5 "Segoe UI",Arial,sans-serif}
+a{color:inherit}
+.page{min-height:100vh;background:radial-gradient(ellipse at 50% 5%,#38291f 0,transparent 38%),linear-gradient(#0b0a09,#090909 70%)}
+.wrap{width:min(1120px,100%);margin:auto;padding:0 28px}
+.head{height:74px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.brand{font:23px Georgia,serif;letter-spacing:.18em;text-decoration:none}
+.brand small{display:block;color:var(--gold);font:9px Arial,sans-serif;letter-spacing:.4em}
+.headmeta{font-size:10px;letter-spacing:.2em;color:var(--muted)}
+.lang{border:1px solid var(--line);padding:7px 12px;border-radius:20px;font-size:10px;letter-spacing:.12em}
+.hero{text-align:center;padding:clamp(78px,11vw,142px) 0 52px}
+.eyebrow{font-size:10px;letter-spacing:.34em;color:var(--gold)}
+h1{font:clamp(58px,10vw,112px)/.95 Georgia,serif;letter-spacing:.08em;font-weight:400;margin:23px 0 18px}
+.tagline{font:clamp(14px,2vw,18px) Georgia,serif;letter-spacing:.2em}
+.intro{max-width:570px;color:#c1b8ab;margin:20px auto 28px}
+.cta{display:inline-flex;align-items:center;min-height:46px;padding:0 19px;background:var(--ivory);color:#171410;font-size:10px;letter-spacing:.15em;text-decoration:none}
+.cta span{padding-left:22px;color:#766244}
+.metaLine{margin:44px auto 0;max-width:750px;border-top:1px solid #d5b67465;border-bottom:1px solid #d5b67465;padding:16px 3px;display:flex;justify-content:center;gap:32px;flex-wrap:wrap;font-size:10px;letter-spacing:.18em;color:#d0c4b2}
+.metaLine b{font-weight:400;color:var(--gold)}
+.routes{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);margin:8px 0 72px}
+.route{padding:18px 4px 18px 14px;position:relative;font:17px Georgia,serif;color:#eee7dc;text-decoration:none}
+.route:before{content:"";position:absolute;left:0;top:24px;width:4px;height:4px;background:var(--gold);border-radius:50%}
+.route small{display:block;font:9px Arial,sans-serif;color:#9e9689;letter-spacing:.17em;margin-top:3px}
+.route:hover,.route:focus-visible{color:var(--gold)}
+.next{padding:0 0 38px;display:flex;align-items:baseline;justify-content:space-between;gap:24px;border-bottom:1px solid var(--line)}
+.next h2{font:29px Georgia,serif;font-weight:400;margin:0}
+.next p{max-width:470px;color:var(--muted);font-size:13px;margin:0}
+.next a{color:var(--gold);white-space:nowrap;letter-spacing:.12em;font-size:10px}
+.end{padding:26px 0 38px;text-align:center;color:#81796f;letter-spacing:.13em;font-size:9px}
+.bottom{display:none}
+@media(max-width:680px){
+ .wrap{padding:0 20px}.head{height:62px}.headmeta{display:none}
+ .hero{padding:clamp(50px,13vw,68px) 0 32px}
+ h1{font-size:clamp(48px,13.8vw,76px);letter-spacing:.055em}
+ .tagline{font-size:13px;line-height:1.75}.intro{font-size:14px}
+ .metaLine{gap:9px 17px;margin-top:32px;font-size:9px}
+ .routes{grid-template-columns:1fr 1fr;margin-bottom:42px}
+ .route{font-size:16px;padding:15px 3px 15px 13px}.route:before{top:22px}
+ .next{display:block;padding-bottom:48px}.next p{line-height:1.7;margin:12px 0}.next a{display:inline-block;margin-top:4px}
+ .end{padding-bottom:85px}
+ .bottom{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:5;padding:10px 13px calc(10px + env(safe-area-inset-bottom));background:#0b0a09ef;border-top:1px solid var(--line);backdrop-filter:blur(12px);gap:10px}
+ .bottom a{flex:1;text-align:center;padding:10px 5px;border:1px solid #d5b67475;color:#eee7dc;font-size:9px;letter-spacing:.1em;text-decoration:none}
+ .bottom a:first-child{background:#d5b674;color:#19150e}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.lang-toggle{display:flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:999px;padding:3px}.lang-toggle button{border:0;background:transparent;color:var(--muted);font:inherit;font-size:10px;letter-spacing:.1em;padding:5px 8px;cursor:pointer;border-radius:999px}.lang-toggle button[aria-pressed="true"]{background:var(--gold);color:#171410}.lang-toggle button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.extras-nav{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.45rem 1.35rem;margin:-52px 0 70px;padding:.7rem 0;border-bottom:1px solid var(--line);font-size:10px;letter-spacing:.1em}.extras-nav span{color:var(--gold);letter-spacing:.17em}.extras-nav a{color:var(--muted);text-decoration:none}.extras-nav a:hover,.extras-nav a:focus-visible{color:var(--gold)}
+@media(max-width:680px){.extras-nav{justify-content:flex-start;gap:.55rem 1rem;margin:-24px 0 44px;padding:.7rem 0;font-size:9px}.extras-nav span{flex-basis:100%}}
+</style>
 </head>
 <body>
-<header class="top">
-  <a class="brand" href="#inicio">JOY <span>ESLAVA</span></a>
-  <nav>
-    <a href="#agenda" data-i18n="agenda">Agenda</a><a href="#radio">Radio Joy</a>
-    <a href="#videos" data-i18n="videos">Vídeos</a><a href="#vip">VIP</a>
-    <a href="#mapa" data-i18n="map">Mapa</a><a href="#carta" data-i18n="menu">Carta</a>
-    <a href="#llegar" data-i18n="arrive">Cómo llegar</a>
-  </nav>
-  <button id="langToggle" type="button">EN</button>
-</header>
-<main id="inicio">
-  <section class="hero">
-    <p class="kicker">Teatro Eslava · Madrid · Metro Sol</p>
-    <h1>JOY ESLAVA</h1>
-    <p data-i18n="hero">Un teatro de verdad. La fiesta no termina.</p>
-    <p id="countdown" aria-live="polite"></p>
-    <div class="cta">
-      <a class="btn gold" href="#agenda" data-i18n="tickets">Entradas aquí</a>
-      <a class="btn" href="https://wa.me/34658275490" target="_blank" rel="noopener noreferrer" data-i18n="tables">Mesas por WhatsApp</a>
-    </div>
-  </section>
-
-  <section id="agenda">
-    <h2 data-i18n="agendaTitle">Próximas noches</h2>
-    <div id="filters" role="group" aria-label="Filtros por sesión"></div>
-    <div id="events" class="grid"></div>
-    <p class="note" data-i18n="agendaNote">Sin precios en la web: cada botón lleva a la ficha de esa noche.</p>
-  </section>
-
-  <section id="radio">
-    <h2>Radio Joy</h2>
-    <p data-i18n="radioNote">Emisora funcional estilo dial GTA. Spotify fino, como «Pa' que retozen».</p>
-    <div class="dial">
-      <button id="prevStation" type="button">L1</button>
-      <div id="stationName" class="station"></div>
-      <button id="nextStation" type="button">R1</button>
-      <button id="radioOff" type="button" data-i18n="off">Apagar</button>
-    </div>
-    <ul id="trackList"></ul>
-    <div id="player"></div>
-    <form id="addTrack">
-      <input name="title" required placeholder="Título" autocomplete="off">
-      <input name="artist" required placeholder="Artista" autocomplete="off">
-      <input name="spotify" required placeholder="Enlace o URI de Spotify" autocomplete="off">
-      <button type="submit" data-i18n="add">Añadir</button>
-    </form>
-    <p class="note" data-i18n="localNote">Las canciones añadidas se guardan en tu navegador (localStorage).</p>
-  </section>
-
-  <section id="videos">
-    <h2 data-i18n="videos">Vídeos</h2>
-    <div id="videoGrid" class="grid"></div>
-    <p class="note">Assets de vídeo: ver assets/README.md (no incluidos en el repo).</p>
-  </section>
-
-  <section id="vip">
-    <h2>VIP en 4 pasos</h2>
-    <ol>
-      <li data-i18n="vip1">Elige noche en la agenda.</li>
-      <li data-i18n="vip2">Escríbenos por WhatsApp 658 275 490.</li>
-      <li data-i18n="vip3">Confirma personas y zona: pista, palcos o escenario.</li>
-      <li data-i18n="vip4">Llega con tu grupo y entra sin taquilla.</li>
-    </ol>
-    <button id="copyVip" type="button" data-i18n="copyVip">Copiar solicitud VIP</button>
-    <button id="sharePlan" type="button" data-i18n="share">Compartir plan al grupo</button>
-    <p id="copyFeedback" aria-live="polite"></p>
-  </section>
-
-  <section id="mapa">
-    <h2 data-i18n="mapTitle">Mapa de la sala</h2>
-    <p data-i18n="mapNote">54 mesas orientativas: pista/escenario, palcos Planta 1 (1xx) y Planta 2 (2xx).</p>
-    <div id="tableMap" class="tables" aria-label="Mapa 2D de mesas"></div>
-    <canvas id="room3d" width="720" height="360" aria-label="Vista 3D esquemática de la sala"></canvas>
-  </section>
-
-  <section id="carta">
-    <h2 data-i18n="menu">Carta</h2>
-    <div id="menuList"></div>
-  </section>
-
-  <section id="llegar">
-    <h2 data-i18n="arrive">Cómo llegar</h2>
-    <p>C/ del Arenal 11, Madrid · Metro Sol · Parking Plaza de las Descalzas</p>
-    <button id="loadMap" type="button" data-i18n="loadMap">Cargar mapa</button>
-    <div id="mapSlot"></div>
-  </section>
-
-  <section id="faq">
-    <h2>FAQ</h2>
-    <details><summary data-i18n="qList">¿Lista gratis?</summary><p data-i18n="aList">Todos los días excepto días excepcionales/especiales.</p></details>
-    <details><summary data-i18n="qDress">¿Dress code?</summary><p data-i18n="aDress">Formal/elegante. No shorts, rotos, chándal, deportivo ni zapatillas de correr.</p></details>
-    <details><summary data-i18n="qAge">¿Edad mínima?</summary><p data-i18n="aAge">Confírmala por WhatsApp 658 275 490.</p></details>
-  </section>
-</main>
-<footer>
-  <p>Joy Eslava · @joyeslavareservas · WhatsApp 658 275 490 · joyeslavareservas@gmail.com</p>
-  <p>TICKETS · site.fourvenues.com/es/andresfbgo</p>
-</footer>
-<button id="chatOpen" type="button" data-i18n="help">Ayuda</button>
-<section id="chat" hidden aria-label="Chat de ayuda">
-  <div id="chatLog"></div>
-  <form id="chatForm"><input id="chatInput" autocomplete="off" placeholder="Pregunta…"><button type="submit">→</button></form>
-</section>
-<script type="module" src="js/app.js"></script>
+<div class="page">
+ <div class="wrap">
+  <header class="head">
+   <a class="brand" href="/" aria-label="Joy Eslava, inicio"><small>JOY</small>ESLAVA</a>
+   <div class="headmeta">TEATRO · CLUB · MADRID</div>
+   <div class="lang-toggle" role="group" aria-label="Language"><button type="button" data-home-lang="es" aria-pressed="true">ES</button><button type="button" data-home-lang="en" aria-pressed="false">EN</button></div>
+  </header>
+  <main>
+   <section class="hero" aria-labelledby="home-title">
+    <div class="eyebrow" data-home-es="TEATRO ESLAVA · C/ DEL ARENAL, 11 · MADRID" data-home-en="TEATRO ESLAVA · CALLE DEL ARENAL, 11 · MADRID">TEATRO ESLAVA · C/ DEL ARENAL, 11 · MADRID</div>
+    <h1 id="home-title">JOY ESLAVA</h1>
+    <div class="tagline" data-home-es="CUANDO TERMINA LA FUNCIÓN,&lt;br&gt;EMPIEZA LA FIESTA." data-home-en="WHEN THE SHOW ENDS,&lt;br&gt;THE PARTY BEGINS.">CUANDO TERMINA LA FUNCIÓN,<br>EMPIEZA LA FIESTA.</div>
+    <p class="intro" data-home-es="Un teatro histórico en pleno centro de Madrid que cada noche se convierte en club: reggaetón, latino y comercial entre palcos dorados." data-home-en="A historic theatre in central Madrid that becomes a club every night: reggaeton, Latin and commercial hits beneath its golden balconies.">Un teatro histórico en pleno centro de Madrid que cada noche se convierte en club: reggaetón, latino y comercial entre palcos dorados.</p>
+    <a class="cta" href="agenda.html"><span data-home-es="PRÓXIMAS NOCHES" data-home-en="UPCOMING NIGHTS">PRÓXIMAS NOCHES</span><span aria-hidden="true">↗</span></a>
+    <div class="metaLine"><span><b data-home-es="CLUB" data-home-en="CLUB">CLUB</b> · 00:00–06:00</span><span><b data-home-es="METRO" data-home-en="METRO">METRO</b> · SOL</span><span><b data-home-es="MESAS" data-home-en="TABLES">MESAS</b> · WHATSAPP</span></div>
+   </section>
+   
+   <nav class="routes" aria-label="Explorar Joy Eslava">
+    <a class="route" href="agenda.html"><span data-home-es="Agenda" data-home-en="What’s on">Agenda</span><small data-home-es="EVENTOS · ENTRADAS" data-home-en="EVENTS · TICKETS">EVENTOS · ENTRADAS</small></a>
+    <a class="route" href="radio.html"><span data-home-es="Radio Joy" data-home-en="Joy Radio">Radio Joy</span><small data-home-es="LAS 5 EMISORAS" data-home-en="FIVE STATIONS">LAS 5 EMISORAS</small></a>
+    <a class="route" href="sala.html"><span data-home-es="La sala" data-home-en="The venue">La sala</span><small data-home-es="FOTOS · VÍDEOS" data-home-en="PHOTOS · VIDEOS">FOTOS · VÍDEOS</small></a>
+    <a class="route" href="vip.html"><span data-home-es="Mesas VIP" data-home-en="VIP tables">Mesas VIP</span><small data-home-es="ZONAS · RESERVAS" data-home-en="AREAS · BOOKINGS">ZONAS · RESERVAS</small></a>
+   </nav>
+   <nav id="mas" class="extras-nav" aria-label="Más opciones">
+    <span data-home-es="MÁS DE JOY ESLAVA" data-home-en="MORE FROM JOY ESLAVA">MÁS DE JOY ESLAVA</span>
+    <a href="plan.html#disena" data-home-es="Diseña tu noche" data-home-en="Design your night">Diseña tu noche</a>
+    <a href="plan.html#pase" data-home-es="Pase privado" data-home-en="Private pass">Pase privado</a>
+    <a href="carta.html" data-home-es="Carta" data-home-en="Bottle list">Carta</a>
+    <a href="informacion.html" data-home-es="Normas · ubicación · preguntas frecuentes" data-home-en="House rules · location · FAQs">Normas · ubicación · preguntas frecuentes</a>
+   </nav>
+   <section class="next" aria-label="Más información">
+    <div><h2 data-home-es="La noche empieza aquí." data-home-en="Your night starts here.">La noche empieza aquí.</h2><p data-home-es="Agenda, sala, radio, reservas e información práctica: entra directo a lo que estás buscando." data-home-en="Events, the venue, radio, bookings and useful details: go straight to what you need.">Agenda, sala, radio, reservas e información práctica: entra directo a lo que estás buscando.</p></div>
+    <a href="informacion.html#faq" data-home-es="INFORMACIÓN PRÁCTICA ↗" data-home-en="PRACTICAL INFORMATION ↗">INFORMACIÓN PRÁCTICA ↗</a>
+   </section>
+  </main>
+  <footer class="end">JOY ESLAVA · TEATRO ESLAVA · MADRID</footer>
+ </div>
+</div>
+<nav class="bottom" aria-label="Accesos rápidos">
+ <a href="agenda.html" data-home-es="AGENDA" data-home-en="WHAT’S ON">AGENDA</a>
+ <a href="https://wa.me/34658275490" target="_blank" rel="noopener noreferrer">MESAS · WHATSAPP</a>
+</nav>
+<script>
+(function(){
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('[data-home-lang]'));
+  function setLang(lang){
+    lang = lang === 'en' ? 'en' : 'es';
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-home-es][data-home-en]').forEach(function(el){
+      el.innerHTML = lang === 'en' ? el.getAttribute('data-home-en').replace(/&lt;br&gt;/g,'<br>') : el.getAttribute('data-home-es').replace(/&lt;br&gt;/g,'<br>');
+    });
+    buttons.forEach(function(button){button.setAttribute('aria-pressed',button.getAttribute('data-home-lang')===lang?'true':'false');});
+    try{localStorage.setItem('je-lang',lang);}catch(e){}
+  }
+  buttons.forEach(function(button){button.addEventListener('click',function(){setLang(button.getAttribute('data-home-lang'));});});
+  var saved='es';try{saved=localStorage.getItem('je-lang')==='en'?'en':'es';}catch(e){}
+  setLang(saved);
+})();
+</script>
 </body>
 </html>

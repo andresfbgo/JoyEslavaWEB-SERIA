@@ -7,6 +7,18 @@
         "title": "Todo de Ti",
         "artist": "Rauw Alejandro",
         "spotify": "3rdAz1fbUfZxYgaCviYhRo"
+      },
+      {
+        "title": "Desesperados",
+        "artist": "Rauw Alejandro, Chencho Corleone",
+        "spotify": "6ZOcbKub95XSDESsKKuH41",
+        "seedBatch": 2
+      },
+      {
+        "title": "DILUVIO",
+        "artist": "Rauw Alejandro",
+        "spotify": "2kz1YOhJiNubjigR1gB1VX",
+        "seedBatch": 2
       }
     ]
   },
@@ -28,6 +40,18 @@
         "title": "Como Antes",
         "artist": "Yandel ft. Wisin",
         "spotify": "5YzA563GXTuwQaRq24z1k5"
+      },
+      {
+        "title": "Rakata",
+        "artist": "Wisin & Yandel",
+        "spotify": "6G0UhxbDja4XhPN6ULxLEA",
+        "seedBatch": 2
+      },
+      {
+        "title": "Noche de Entierro",
+        "artist": "Daddy Yankee, Wisin & Yandel, Zion, Héctor \"El Father\", Tonny Tun Tun",
+        "spotify": "6ksWMnPcHNyNoNf3y1BQCO",
+        "seedBatch": 2
       }
     ]
   },
@@ -44,13 +68,56 @@
         "title": "La Mudanza - Tech House Latin House",
         "artist": "Tom Gasco",
         "spotify": "5ZJhKQIP77l8bMWgKcXPET"
+      },
+      {
+        "title": "Si Antes Te Hubiera Conocido",
+        "artist": "KAROL G",
+        "spotify": "6WatFBLVB0x077xWeoVc2k",
+        "seedBatch": 2
+      },
+      {
+        "title": "La Bachata",
+        "artist": "Manuel Turizo",
+        "spotify": "5ww2BF9slyYgNOk37BlC4u",
+        "seedBatch": 2
       }
     ]
   },
   {
     "id": "ola",
     "name": "La Ola",
-    "tracks": []
+    "tracks": [
+      {
+        "title": "Take on Me",
+        "artist": "a-ha",
+        "spotify": "3aNOawvuX2zhTue38CfItP",
+        "seedBatch": 2
+      },
+      {
+        "title": "Sweet Dreams (Are Made of This) - 2005 Remaster",
+        "artist": "Eurythmics, Annie Lennox, Dave Stewart",
+        "spotify": "1TfqLAPs4K3s2rJMoCokcS",
+        "seedBatch": 2
+      },
+      {
+        "title": "Everybody Wants To Rule The World",
+        "artist": "Tears For Fears",
+        "spotify": "549uy0XS5ENJYUW8I2cWCL",
+        "seedBatch": 2
+      },
+      {
+        "title": "Blue Monday - 2016 Remaster",
+        "artist": "New Order",
+        "spotify": "7GxbWy5vhNxm3pBddf8rmA",
+        "seedBatch": 2
+      },
+      {
+        "title": "A Little Respect",
+        "artist": "Erasure",
+        "spotify": "2RVQIq7bLi4Eu6xHPyQ46t",
+        "seedBatch": 2
+      }
+    ]
   },
   {
     "id": "beata",
@@ -75,6 +142,18 @@
         "title": "AYE AYA",
         "artist": "Travmkind",
         "spotify": "4fqJYkizds1duJzvqLdJs4"
+      },
+      {
+        "title": "Where You Are",
+        "artist": "John Summit, HAYLA",
+        "spotify": "3pUz2qJe5nqZemi3hhIxMk",
+        "seedBatch": 2
+      },
+      {
+        "title": "Rhyme Dust",
+        "artist": "MK, Dom Dolla",
+        "spotify": "59QDyqLww2pxyg9ijOPO7f",
+        "seedBatch": 2
       }
     ]
   }

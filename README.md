@@ -83,15 +83,16 @@ Idea de Andres, estilo dial de radio de GTA VI: **no es un vídeo**, es una emis
 
 - Fondo: imagen del teatro con palcos y letrero JOY ESLAVA que pasó Andres; dial funcional montado encima con VEHÍCULO/RADIO/ON DEMAND, APAGAR, L1/R1 y nombre de emisora debajo.
 - **5 estaciones** con su logo: Cocoteo FM, BellaqueoLab, Latido Latino, La Ola y La Beata.
-- Canciones con **embed oficial fino de Spotify** (152 px), como pidió Andres («fino como Pa' que retozen»); nada de YouTube en las iniciales. Al añadir, el formulario recomienda Spotify y acepta enlace de compartir, embed y URI `spotify:track:…`.
+- Canciones con **embed oficial de Spotify**: 152 px en escritorio y 168 px en móvil. Al añadir, el formulario recomienda Spotify y acepta enlace de compartir, embed y URI `spotify:track:…`.
 - Se pueden **añadir y borrar canciones por estación** y restablecer listas. Guardado en **localStorage del navegador de cada visitante**, por estación, con migración que no duplica ni borra lo añadido.
-- **Decisión pendiente de Andres**: si las canciones que él añada deben verse para todo el mundo. Vías: (a) Andres dice las canciones y se meten en la web para todos republicando; (b) playlist de Spotify por estación y la web se actualiza sola. Su Spotify está conectado y ya tiene playlist «Joy Eslava».
-- Canciones iniciales (dadas por Andres + verificadas en los feeds de Instagram de cada sesión, sin inventar):
+- **Decisión pendiente de Andres**: si las canciones que él añada desde su navegador deben verse para todo el mundo. La semilla editorial sí se despliega para todas las personas al actualizar la web; las adiciones manuales siguen en el `localStorage` de cada navegador. Sin integrar Spotify API ni sincronización automática de playlists.
+- Temas base identificados en sesiones y feeds (separados de las sugerencias editoriales):
   - Cocoteo FM: «Todo de Ti» — Rauw Alejandro.
-  - BellaqueoLab: «Siente el Boom» — Tito El Bambino ft. Randy; «Pa' que retozen» — Tego Calderón; «Como Antes» — Yandel ft. Wisin (de su feed @bellaqueolab).
-  - Latido Latino: «BbY WOW» — Karol G, Judeline, rusowsky; «La Mudanza (Tech House)» — Tom Gasco (de @latidolatino.es).
-  - La Ola: vacía, sin tema inventado, lista para añadir.
-  - La Beata (tecnohouse, de @soylabeata): «Masud» — Aaar, Dj Jean Paredes; «Taka Ta» — GOLDBAUM; «Mirror» — PaulWetz; «AYE AYA» — Travmkind.
+  - BellaqueoLab: «Siente el Boom» — Tito El Bambino ft. Randy; «Pa' que retozen» — Tego Calderón; «Como Antes» — Yandel ft. Wisin.
+  - Latido Latino: «BbY WOW» — Karol G, Judeline, rusowsky; «La Mudanza (Tech House)» — Tom Gasco.
+  - La Beata: «Masud» — Aaar, Dj Jean Paredes; «Taka Ta» — GOLDBAUM; «Mirror» — PaulWetz; «AYE AYA» — Travmkind.
+- Sugerencias editoriales añadidas para completar el dial (no atribuidas a feeds): Cocoteo FM: «Desesperados», «DILUVIO»; BellaqueoLab: «Rakata», «Noche de Entierro»; Latido Latino: «Si Antes Te Hubiera Conocido», «La Bachata»; La Ola: «Take on Me», «Sweet Dreams», «Everybody Wants To Rule The World», «Blue Monday», «A Little Respect»; La Beata: «Where You Are», «Rhyme Dust».
+- Los 13 temas editoriales se insertan una sola vez en las listas guardadas existentes mediante una marca de versión por lote; no reaparecen si el visitante los elimina. Los enlaces admiten solo URI de canción de Spotify válidas.
 - Material relacionado fuera de la web: reel dial GTA v2 (70 s, 10 estaciones), dial ajustado v3 (30 s, 5 estaciones), 5 vídeos «click» por sesión y pack de publicación, en `workspace/instagram/reels/gta-radio-joy/`. Sin publicar; Andres valida canciones y orden.
 
 ## 7. Historial resumido
@@ -1944,3 +1945,14 @@ Si Andres decide salir del enlace con marca de Muse a hosting propio:
 ### 35.17 Frase de control para quien continúe
 
 Si un cambio toca enlaces, datos, embeds, almacenamiento o terceros, no basta con que «se vea bien»: hay que decir qué destino abre, qué dato guarda, qué dominio nuevo contacta, qué pasa con entrada maliciosa y cómo se probó en móvil. Si no se puede responder, el cambio no está listo.
+
+
+## 36. Radio Joy y primer despliegue en Netlify — 2026-12-21
+
+- Radio Joy se completó con 13 recomendaciones editoriales de Spotify, marcadas explícitamente como sugerencias y separadas de temas identificados en sesiones/feeds. Se rellenó La Ola con cinco clásicos de synth-pop/pop ochentero.
+- Se mejoró el diseño móvil con fila de emisoras deslizable, scroll-snap, blancos táctiles mínimos de 44 px y reproductor/controles reordenados.
+- El lote de música se integra una sola vez en las listas locales antiguas y no reaparece tras borrarse. El detalle técnico y los IDs están en [docs/actualizacion-radio-joy-netlify-2026-12-21.md](docs/actualizacion-radio-joy-netlify-2026-12-21.md).
+- [Plan para avanzar de pre-alpha a alpha, beta y v1](docs/plan-pruebas-prealpha-alpha-beta.md). La lista separa comprobaciones del dueño de Joy y del equipo técnico.
+- La web se desplegó por Netlify Drop en `https://resonant-jelly-145d69.netlify.app/`. El 21 dic Andres autorizó hacerla pública; cualquiera con el enlace puede visitar la producción. El deploy es manual y el repo no está conectado a despliegue continuo. La captura del archivo `web/_headers` en el paquete no prueba que cada cabecera esté activa: falta comprobarlas en una respuesta HTTP.
+- En el dashboard de Netlify se observó el agente Google Antigravity (Gemini 3.8 Flash). Es una herramienta del panel y no un chatbot incorporado a la web.
+- La nota técnica lista las rutas verificadas, límites de pruebas y procedimiento de carga. La rama de código es `codex/hardening-radio-chat`; no equivale a que el PR #1 esté fusionado en `main`.
