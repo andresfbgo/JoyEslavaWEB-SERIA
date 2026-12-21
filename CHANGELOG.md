@@ -12,5 +12,5 @@
 ## 2026-12-21 — Radio Joy móvil y Netlify
 - Ajustes responsive de navegación entre emisoras, área táctil y controles del reproductor.
 - Se documentaron validación de enlaces Spotify, migración local por lotes y 13 canciones nuevas.
-- Primera publicación de la web modular editada mediante Netlify Drop; proyecto privado, despliegue manual.
+- Publicación del paquete estático de la web editada mediante Netlify Drop; proyecto privado, despliegue manual.
 - Informe técnico detallado: `docs/actualizacion-radio-joy-netlify-2026-12-21.md`.
