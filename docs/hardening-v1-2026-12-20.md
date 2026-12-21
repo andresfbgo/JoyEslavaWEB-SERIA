@@ -42,3 +42,7 @@ La exportación original de `web-real-bloques/` permanece intacta. Esta versión
 - La rama se mantiene como borrador para revisión. La publicación y la comprobación en dispositivos reales quedan pendientes.
 
 - La raíz de Netlify sirve ahora `web/index.html`: portada con degradado, CTA y cuatro accesos a agenda, radio, sala y VIP. Los accesos apuntan por ahora a las secciones reales de la página completa `joy-eslava-editable.html`; no se ha duplicado la radio ni inventado contenido.
+
+- Se crearon páginas interiores independientes: `agenda.html` (eventos y calendario), `radio.html`, `sala.html` (fotos y vídeos) y `vip.html` (selector, plano y solicitud). Comparten cabecera y enlaces de navegación; la portada enlaza a estas rutas.
+- El selector ES/EN de la portada guarda preferencia local y cambia el idioma del texto de inicio. Se redujo el espacio superior en móvil.
+- El calendario reutiliza los flyers ya incrustados en las tarjetas; así no depende de rutas de flyers que no existen en el repositorio.
