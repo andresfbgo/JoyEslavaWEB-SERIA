@@ -435,7 +435,9 @@
     font-family:var(--font-body);display:flex;flex-direction:column;gap:.35rem;
   }
   .cal-cell.blank{background:transparent;border-color:transparent}
-  .cal-cell.empty{opacity:.45;min-height:3.2rem}
+  .cal-cell.empty{opacity:.58;min-height:100%;cursor:pointer}
+  .cal-cell.empty:hover{opacity:.85;border-color:var(--line)}
+  .cal-cell.empty .cal-no-event{margin:auto;color:var(--muted-2);font-size:1.2rem;line-height:1}
   .cal-cell.has-ev{cursor:pointer;transition:border-color .2s ease}
   .cal-cell.has-ev:hover{border-color:var(--gold)}
   .cal-cell.has-ev:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
@@ -466,6 +468,7 @@
     font-size:clamp(1.15rem,3vw,1.5rem);margin:0 0 1rem;
   }
   .cal-panel h3 .fest-name{color:var(--red-bright)}
+  .cal-empty-note{margin:.25rem 0 0;color:var(--muted);font-size:.92rem}
   .cal-rows{display:grid;gap:.7rem}
   .cal-row{
     display:flex;align-items:center;gap:1rem;text-decoration:none;
@@ -777,7 +780,8 @@
     .cal-ev-t{font-size:.56rem}
     .cal-ev-h{font-size:.6rem}
     .cal-panel{padding:1rem}
-    .cal-row{gap:.7rem}
+    .cal-row{display:grid;grid-template-columns:52px minmax(0,1fr);gap:.65rem;align-items:center}
+    .cal-row-go{grid-column:2;margin:0;justify-self:start}
     .cal-row-in strong{font-size:.88rem}
     .map3d-box{aspect-ratio:4/3.4}
     .sala-count b{font-size:1.6rem}
@@ -2531,8 +2535,11 @@
   }
   function renderPanel(){
     var evs = eventsFor(selectedDay);
-    if (!evs) { panel.innerHTML = ''; return; }
     var isFest = selectedDay === 'd24' || selectedDay === 'd31';
+    if (!evs) {
+      panel.innerHTML = '<h3>' + dayLabel(selectedDay) + '</h3><p class="cal-empty-note">Todavía no hay una sesión publicada para este día.</p>';
+      return;
+    }
     var past = keyPast(selectedDay);
     var html = '<h3>' + dayLabel(selectedDay) + (isFest ? ' · <span class="fest-name">' + (selectedDay === 'd24' ? 'Nochebuena' : 'Nochevieja') + '</span>' : '') + (past ? ' · <span class="fest-name">ya celebrada</span>' : '') + '</h3><div class="cal-rows">';
     evs.forEach(function(ev){
@@ -2562,22 +2569,17 @@
       return d;
     }
     function dayCell(key, num, evs, fest){
-      if (!evs) {
-        var d = document.createElement('div');
-        d.className = 'cal-cell empty';
-        d.innerHTML = '<span class="cal-num">' + num + '</span>';
-        return d;
-      }
       var b = document.createElement('button');
       b.type = 'button';
       var today0 = new Date(); today0.setHours(0, 0, 0, 0);
-      b.className = 'cal-cell has-ev' + (fest ? ' fest' : '') + (keyPast(key) ? ' past' : '') + (keyDate(key).getTime() === today0.getTime() ? ' today' : '');
+      b.className = 'cal-cell' + (evs ? ' has-ev' : ' empty') + (fest ? ' fest' : '') + (keyPast(key) ? ' past' : '') + (keyDate(key).getTime() === today0.getTime() ? ' today' : '');
       b.setAttribute('data-day', key);
-      b.setAttribute('aria-label', dayLabel(key) + (keyPast(key) ? ' (ya celebrada)' : '') + ': ' + evs.map(function(e){ return e.t + ' a las ' + e.h; }).join('; '));
-      b.innerHTML = '<span class="cal-num">' + num + '</span>'
-        + flyerCellHTML(evs[0], key)
-        + '<span class="cal-ev-t">' + evs[0].t.replace(/ x Joy Eslava.*$/, '').replace(/ Joy Eslava.*$/, '').replace(/ — .*$/, '').replace(/^Martes$/, 'Mar').replace(/^Miércoles$/, 'Mié').replace(/^Jueves$/, 'Jue').replace(/^Viernes$/, 'Vie').replace(/^Sábado$/, 'Sáb').replace(/^Domingo$/, 'Dom') + '</span>'
-        + '<span class="cal-ev-h">' + evs[0].h + '</span>';
+      b.setAttribute('aria-label', dayLabel(key) + (keyPast(key) ? ' (ya celebrada)' : '') + (evs ? ': ' + evs.map(function(e){ return e.t + ' a las ' + e.h; }).join('; ') : ': sin sesión publicada'));
+      b.innerHTML = '<span class="cal-num">' + num + '</span>' + (evs
+        ? flyerCellHTML(evs[0], key)
+          + '<span class="cal-ev-t">' + evs[0].t.replace(/ x Joy Eslava.*$/, '').replace(/ Joy Eslava.*$/, '').replace(/ — .*$/, '').replace(/^Martes$/, 'Mar').replace(/^Miércoles$/, 'Mié').replace(/^Jueves$/, 'Jue').replace(/^Viernes$/, 'Vie').replace(/^Sábado$/, 'Sáb').replace(/^Domingo$/, 'Dom') + '</span>'
+          + '<span class="cal-ev-h">' + evs[0].h + '</span>'
+        : '<span class="cal-no-event" aria-hidden="true">—</span>');
       b.addEventListener('click', function(){ selectDay(key, b); });
       return b;
     }
