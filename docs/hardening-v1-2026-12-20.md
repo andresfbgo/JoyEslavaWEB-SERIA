@@ -51,3 +51,5 @@ La exportación original de `web-real-bloques/` permanece intacta. Esta versión
 - La vista previa local incluye las 28 piezas de vídeo, por lo que los botones no quedan apuntando a recursos ausentes.
 
 - Pase privado: `plan.html` incorpora las sesiones futuras de Agenda como fuente de datos; antes el selector quedaba vacío al no existir `#eventGrid` en esa página.
+
+- Pase privado: cada sesión transporta la imagen de su flyer al canvas. Si no tiene imagen, o falla al cargar, se conserva el fondo genérico; los cambios rápidos de sesión invalidan la imagen anterior para evitar que aparezca el flyer equivocado.
