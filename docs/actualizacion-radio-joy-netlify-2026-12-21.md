@@ -4,13 +4,13 @@
 **Repositorio:** [JoyEslavaWEB-SERIA](https://github.com/andresfbgo/JoyEslavaWEB-SERIA)  
 **Rama:** `codex/hardening-radio-chat`  
 **PR de trabajo:** [#1](https://github.com/andresfbgo/JoyEslavaWEB-SERIA/pull/1)  
-**Estado de publicación:** desplegada en Netlify como proyecto privado.
+**Estado de publicación:** desplegada en Netlify Drop el 2026-12-21; primero privada y después pública por autorización expresa de Andres.
 
 ## Resumen
 
 Esta entrega completa la selección editorial de Radio Joy en las cinco emisoras, mejora los controles en móvil y deja registrada la publicación de la web. Los temas añadidos son recomendaciones curadas por estilo; no se atribuyen a sesiones o feeds oficiales. La página desplegada se comprobó en la URL de Netlify y sus rutas principales abren la página esperada.
 
-La web está en [https://resonant-jelly-145d69.netlify.app/](https://resonant-jelly-145d69.netlify.app/). El proyecto sigue privado; la URL no equivale a acceso público para cualquier visitante. La visibilidad no se cambió.
+La web está en [https://resonant-jelly-145d69.netlify.app/](https://resonant-jelly-145d69.netlify.app/). La visibilidad empezó como privada y el 2026-12-21 Andres autorizó cambiar el proyecto a público. Netlify confirmó “Your project is public”; la portada cargó al recargar.
 
 ## Archivos de código afectados
 
@@ -105,7 +105,7 @@ El panel mostrado durante la publicación tenía un bloque “Work with an AI ag
 - No se ejecutó una suite automatizada de pruebas.
 - La reproducción efectiva de cada tema en una cuenta Spotify no se comprobó con audio; la verificación fue de estructura, IDs, embeds configurados y contenido renderizado.
 - Los headers se incluyeron pero faltó consultar una respuesta HTTP para confirmar su aplicación efectiva.
-- El proyecto se mantiene privado y Netlify sigue usando un deploy manual. No hay un dominio propio conectado ni despliegue continuo por commit.
+- El proyecto es público y Netlify sigue usando un deploy manual. No hay un dominio propio conectado ni despliegue continuo por commit.
 
 ## Referencias
 
