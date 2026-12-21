@@ -18,3 +18,7 @@
 ## 2026-12-21 — Publicación abierta
 - Por autorización explícita de Andres, el proyecto Netlify pasó de privado a público.
 - El dashboard confirmó que cualquiera puede visitar la URL de producción; portada verificada tras recarga.
+
+## 2026-12-21 — Plan de pre-alpha a v1
+- Checklist manual para Andres, revisión técnica para el equipo y criterios de salida de alpha, beta y v1.
+- Documento: `docs/plan-pruebas-prealpha-alpha-beta.md`.
