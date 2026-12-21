@@ -935,17 +935,37 @@
     .radio-stage{aspect-ratio:5/6}
     .radio-stage-ui{padding:44% 0 0}
     .radio-stage .radio-dial{padding:.65rem .7rem .25rem}
-    .radio-stage .radio-tune{padding:.45rem 1rem 0}
+    .radio-stage .radio-tune{padding:.45rem .8rem 0}
     .radio-stage .radio-station .rs-name{font-size:.54rem;letter-spacing:.03em}
-    .radio-dial{gap:.45rem}
-    .radio-stations{gap:.42rem}
-    .radio-station .rs-name{font-size:.6rem;letter-spacing:.06em}
+    .radio-dial{gap:.4rem}
+    .radio-stations{
+      display:flex;gap:.55rem;overflow-x:auto;overscroll-behavior-x:contain;
+      scroll-snap-type:x mandatory;scrollbar-width:thin;padding:.2rem .4rem .45rem;
+      -webkit-overflow-scrolling:touch
+    }
+    .radio-station{flex:0 0 4.15rem;scroll-snap-align:center;min-height:44px}
+    .radio-station .rs-name{font-size:.57rem;letter-spacing:.045em}
     .radio-station .rs-count{font-size:.62rem}
+    .radio-off{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
     .radio-off .off-txt{display:none}
-    .radio-panel{padding:1rem .9rem}
-    .radio-form{grid-template-columns:minmax(0,1fr)}
-    .radio-song .src{display:none}
+    .radio-tune button{min-width:44px;min-height:44px}
     .radio-now .rn-station{font-size:1.08rem;letter-spacing:.18em}
+    .radio-panels{gap:.7rem;margin-top:1rem}
+    .radio-panel{padding:1rem .9rem}
+    .radio-embed{min-height:168px}
+    .radio-embed .sp{height:168px}
+    .radio-placeholder{height:168px}
+    .radio-controls{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+    .radio-controls .btn{min-height:44px;padding:.65rem .55rem;white-space:normal}
+    .radio-controls #radioPlayFirst{grid-column:1/-1;grid-row:1}
+    .radio-controls #radioPrevSong{grid-column:1;grid-row:2}
+    .radio-controls #radioNextSong{grid-column:2;grid-row:2}
+    .radio-song{min-height:56px;padding:.7rem}
+    .radio-song .play{width:40px;height:40px}
+    .radio-form{grid-template-columns:minmax(0,1fr)}
+    .radio-form input{min-height:44px}
+    .radio-form .btn{min-height:44px}
+    .radio-song .src{display:none}
   }
 
 </style>
