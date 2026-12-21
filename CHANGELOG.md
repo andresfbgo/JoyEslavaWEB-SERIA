@@ -14,3 +14,7 @@
 - Se documentaron validación de enlaces Spotify, migración local por lotes y 13 canciones nuevas.
 - Publicación del paquete estático de la web editada mediante Netlify Drop; proyecto privado, despliegue manual.
 - Informe técnico detallado: `docs/actualizacion-radio-joy-netlify-2026-12-21.md`.
+
+## 2026-12-21 — Publicación abierta
+- Por autorización explícita de Andres, el proyecto Netlify pasó de privado a público.
+- El dashboard confirmó que cualquiera puede visitar la URL de producción; portada verificada tras recarga.
