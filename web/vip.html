@@ -2242,7 +2242,7 @@
     var d = keyDate(key), iso = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
     var cards = Array.prototype.slice.call(document.querySelectorAll('#eventGrid .card'));
     var fallback = '';
-    function norm(t){ return (t || '').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\\s+/g, ' ').trim(); }
+    function norm(t){ return (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim(); }
     var wanted = norm(ev.t);
     for (var i = 0; i < cards.length; i++) {
       if (cards[i].getAttribute('data-date') !== iso) continue;
