@@ -46,3 +46,6 @@ La exportación original de `web-real-bloques/` permanece intacta. Esta versión
 - Se crearon páginas interiores independientes: `agenda.html` (eventos y calendario), `radio.html`, `sala.html` (fotos y vídeos) y `vip.html` (selector, plano y solicitud). Comparten cabecera y enlaces de navegación; la portada enlaza a estas rutas.
 - El selector ES/EN de la portada guarda preferencia local y cambia el idioma del texto de inicio. Se redujo el espacio superior en móvil.
 - El calendario reutiliza los flyers ya incrustados en las tarjetas; así no depende de rutas de flyers que no existen en el repositorio.
+
+- Se amplió la navegación con páginas de Diseño tu noche/Pase privado, Carta e Información (normas, ubicación, FAQ y legal). Agenda tiene salto visible a calendario; Sala enlaza fotos y vídeos; VIP enlaza el plano oficial y el plano 2D. La portada mantiene los cuatro destinos principales y ofrece los accesos secundarios debajo.
+- La vista previa local incluye las 28 piezas de vídeo, por lo que los botones no quedan apuntando a recursos ausentes.
