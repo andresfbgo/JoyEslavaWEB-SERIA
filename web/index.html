@@ -56,6 +56,8 @@ h1{font:clamp(58px,10vw,112px)/.95 Georgia,serif;letter-spacing:.08em;font-weigh
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .lang-toggle{display:flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:999px;padding:3px}.lang-toggle button{border:0;background:transparent;color:var(--muted);font:inherit;font-size:10px;letter-spacing:.1em;padding:5px 8px;cursor:pointer;border-radius:999px}.lang-toggle button[aria-pressed="true"]{background:var(--gold);color:#171410}.lang-toggle button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.extras-nav{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.45rem 1.35rem;margin:-52px 0 70px;padding:.7rem 0;border-bottom:1px solid var(--line);font-size:10px;letter-spacing:.1em}.extras-nav span{color:var(--gold);letter-spacing:.17em}.extras-nav a{color:var(--muted);text-decoration:none}.extras-nav a:hover,.extras-nav a:focus-visible{color:var(--gold)}
+@media(max-width:680px){.extras-nav{justify-content:flex-start;gap:.55rem 1rem;margin:-24px 0 44px;padding:.7rem 0;font-size:9px}.extras-nav span{flex-basis:100%}}
 </style>
 </head>
 <body>
@@ -75,6 +77,13 @@ h1{font:clamp(58px,10vw,112px)/.95 Georgia,serif;letter-spacing:.08em;font-weigh
     <a class="cta" href="agenda.html"><span data-home-es="PRÓXIMAS NOCHES" data-home-en="UPCOMING NIGHTS">PRÓXIMAS NOCHES</span><span aria-hidden="true">↗</span></a>
     <div class="metaLine"><span><b data-home-es="CLUB" data-home-en="CLUB">CLUB</b> · 00:00–06:00</span><span><b data-home-es="METRO" data-home-en="METRO">METRO</b> · SOL</span><span><b data-home-es="MESAS" data-home-en="TABLES">MESAS</b> · WHATSAPP</span></div>
    </section>
+   <nav class="extras-nav" aria-label="Más opciones">
+    <span>MÁS DE JOY ESLAVA</span>
+    <a href="plan.html#disena">Diseña tu noche</a>
+    <a href="plan.html#pase">Pase privado</a>
+    <a href="carta.html">Carta</a>
+    <a href="informacion.html">Normas · ubicación · preguntas frecuentes</a>
+   </nav>
    <nav class="routes" aria-label="Explorar Joy Eslava">
     <a class="route" href="agenda.html"><span data-home-es="Agenda" data-home-en="What’s on">Agenda</span><small data-home-es="EVENTOS · ENTRADAS" data-home-en="EVENTS · TICKETS">EVENTOS · ENTRADAS</small></a>
     <a class="route" href="radio.html"><span data-home-es="Radio Joy" data-home-en="Joy Radio">Radio Joy</span><small data-home-es="LAS 5 EMISORAS" data-home-en="FIVE STATIONS">LAS 5 EMISORAS</small></a>
