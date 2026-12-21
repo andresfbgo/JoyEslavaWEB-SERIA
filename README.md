@@ -86,12 +86,13 @@ Idea de Andres, estilo dial de radio de GTA VI: **no es un vídeo**, es una emis
 - Canciones con **embed oficial fino de Spotify** (152 px), como pidió Andres («fino como Pa' que retozen»); nada de YouTube en las iniciales. Al añadir, el formulario recomienda Spotify y acepta enlace de compartir, embed y URI `spotify:track:…`.
 - Se pueden **añadir y borrar canciones por estación** y restablecer listas. Guardado en **localStorage del navegador de cada visitante**, por estación, con migración que no duplica ni borra lo añadido.
 - **Decisión pendiente de Andres**: si las canciones que él añada deben verse para todo el mundo. Vías: (a) Andres dice las canciones y se meten en la web para todos republicando; (b) playlist de Spotify por estación y la web se actualiza sola. Su Spotify está conectado y ya tiene playlist «Joy Eslava».
-- Canciones iniciales (dadas por Andres + verificadas en los feeds de Instagram de cada sesión, sin inventar):
+- Temas base identificados en sesiones y feeds (separados de las sugerencias editoriales):
   - Cocoteo FM: «Todo de Ti» — Rauw Alejandro.
-  - BellaqueoLab: «Siente el Boom» — Tito El Bambino ft. Randy; «Pa' que retozen» — Tego Calderón; «Como Antes» — Yandel ft. Wisin (de su feed @bellaqueolab).
-  - Latido Latino: «BbY WOW» — Karol G, Judeline, rusowsky; «La Mudanza (Tech House)» — Tom Gasco (de @latidolatino.es).
-  - La Ola: vacía, sin tema inventado, lista para añadir.
-  - La Beata (tecnohouse, de @soylabeata): «Masud» — Aaar, Dj Jean Paredes; «Taka Ta» — GOLDBAUM; «Mirror» — PaulWetz; «AYE AYA» — Travmkind.
+  - BellaqueoLab: «Siente el Boom» — Tito El Bambino ft. Randy; «Pa' que retozen» — Tego Calderón; «Como Antes» — Yandel ft. Wisin.
+  - Latido Latino: «BbY WOW» — Karol G, Judeline, rusowsky; «La Mudanza (Tech House)» — Tom Gasco.
+  - La Beata: «Masud» — Aaar, Dj Jean Paredes; «Taka Ta» — GOLDBAUM; «Mirror» — PaulWetz; «AYE AYA» — Travmkind.
+- Sugerencias editoriales añadidas para completar el dial (no atribuidas a feeds): Cocoteo FM: «Desesperados», «DILUVIO»; BellaqueoLab: «Rakata», «Noche de Entierro»; Latido Latino: «Si Antes Te Hubiera Conocido», «La Bachata»; La Ola: «Take on Me», «Sweet Dreams», «Everybody Wants To Rule The World», «Blue Monday», «A Little Respect»; La Beata: «Where You Are», «Rhyme Dust».
+- Los 13 temas editoriales se insertan una sola vez en las listas guardadas existentes mediante una marca de versión por lote; no reaparecen si el visitante los elimina. Los enlaces admiten solo URI de canción de Spotify válidas.
 - Material relacionado fuera de la web: reel dial GTA v2 (70 s, 10 estaciones), dial ajustado v3 (30 s, 5 estaciones), 5 vídeos «click» por sesión y pack de publicación, en `workspace/instagram/reels/gta-radio-joy/`. Sin publicar; Andres valida canciones y orden.
 
 ## 7. Historial resumido
