@@ -208,6 +208,7 @@
 - **Verificación:** los scripts inline pasan parseo de sintaxis; la página de radio muestra cinco emisoras con conteos 3/5/4/5/6. Se visitaron portada, agenda, radio, plan, sala, VIP, carta e información en Netlify.
 - **Publicado:** [resonant-jelly-145d69.netlify.app](https://resonant-jelly-145d69.netlify.app/), mediante Netlify Drop. El proyecto sigue privado; no se cambió su visibilidad. El despliegue es manual, no se conecta aún al repo. Las cabeceras `_headers` se incluyeron en el paquete, pero queda comprobarlas en la respuesta HTTP.
 - **IA de Netlify:** el dashboard mostró Google Antigravity (Gemini 3.8 Flash), cuyo agente trabaja con previews. No se usó para esta entrega y no está integrado en la web publicada.
+- **Cambio posterior de visibilidad:** a petición explícita de Andres, Netlify pasó el proyecto de privado a público. Confirmación del dashboard: “Your project is public”; la portada cargó tras recargar. Ahora cualquiera con el enlace puede acceder a producción. El despliegue sigue siendo manual.
 - **Detalle técnico:** [docs/actualizacion-radio-joy-netlify-2026-12-21.md](docs/actualizacion-radio-joy-netlify-2026-12-21.md).
 
 Esta anotación actualiza el estado de La Ola y de publicación que figuraba en entradas anteriores; esas líneas conservan su valor histórico a la fecha original.
