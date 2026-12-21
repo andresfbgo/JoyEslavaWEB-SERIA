@@ -1,14 +1,7 @@
 <!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark"><meta name="theme-color" content="#0b0a08">
-<title>Agenda Joy Eslava — Entradas, listas y eventos</title>
-<meta name="description" content="Consulta la agenda de Joy Eslava, filtra por sesión y accede directamente a entradas, listas y mesas.">
-<link rel="preconnect" href="https://fonts.googleapis.com" />
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#0b0a08"><title>Agenda Joy Eslava — Entradas, listas y eventos</title><meta name="description" content="Consulta los próximos eventos de Joy Eslava, filtra por sesión y abre la ficha de entradas o mesas."><link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-<style>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" /><style>
   :root{
     --bg:#0b0a08;
     --bg-2:#12100d;
@@ -1872,7 +1865,6 @@
     .sel-actions .btn{min-height:3.1rem}
   }
 </style>
-<link rel="stylesheet" href="assets/css/joy-editorial-refine.css?v=1">
 <style>
 .inner-head{position:sticky;top:0;z-index:20;background:rgba(11,10,8,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line-soft)}
 .inner-head-in{width:min(1280px,100%);margin:auto;min-height:64px;padding:.65rem 2rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
@@ -1884,12 +1876,9 @@
 .inner-lang{display:flex;gap:.2rem;border:1px solid var(--line-soft);border-radius:999px;padding:.15rem}
 .inner-lang button{border:0;border-radius:999px;background:transparent;color:var(--muted);padding:.35rem .55rem;font:inherit;font-size:.68rem;cursor:pointer}
 .inner-lang button[aria-pressed=true]{background:var(--gold);color:#171410}
-@media(max-width:680px){.inner-head-in{padding:.55rem 1rem;min-height:58px}.inner-nav{gap:.65rem}.inner-nav a:not([aria-current=page]){display:none}.inner-lang button{padding:.3rem .45rem}#eventos .wrap{padding-left:1rem;padding-right:1rem}}
-</style>
-</head>
-<body>
-<header class="inner-head"><div class="inner-head-in"><a class="inner-brand" href="index.html">JOY <span>ESLAVA</span></a><nav class="inner-nav" aria-label="Navegación principal"><a href="agenda.html" aria-current="page">Agenda</a><a href="radio.html">Radio Joy</a><a href="sala.html">La sala</a><a href="vip.html">Mesas VIP</a></nav><div class="inner-lang lang-toggle" role="group" aria-label="Idioma / Language"><button type="button" data-set-lang="es" aria-pressed="true">ES</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button></div></div></header>
-<main><section id="eventos">
+@media(max-width:680px){.inner-head-in{padding:.55rem 1rem;min-height:58px}.inner-nav{gap:.65rem}.inner-nav a:not([aria-current=page]){display:none}.inner-lang button{padding:.3rem .45rem}.inner-nav a[aria-current=page]{display:block}}
+</style></head>
+<body><header class="inner-head"><div class="inner-head-in"><a class="inner-brand" href="index.html">JOY <span>ESLAVA</span></a><nav class="inner-nav" aria-label="Navegación principal"><a href="agenda.html" aria-current="page">Agenda</a><a href="radio.html" >Radio Joy</a><a href="sala.html" >La sala</a><a href="vip.html" >Mesas VIP</a></nav><div class="inner-lang lang-toggle" role="group" aria-label="Idioma / Language"><button type="button" data-set-lang="es" aria-pressed="true">ES</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button></div></div></header><main><section id="eventos">
     <div class="wrap">
       <div class="sec-head">
         <span class="kicker">Agenda</span>
@@ -2179,10 +2168,20 @@
         <a class="btn btn-outline" href="#videos">Ver vídeos</a>
       </div>
     </div>
-  </section></main>
-<footer style="border-top:1px solid var(--line-soft);padding:1.3rem;text-align:center;color:var(--muted);font-size:.75rem;letter-spacing:.1em"><a href="index.html" style="color:inherit;text-decoration:none">JOY ESLAVA · MADRID</a></footer>
-<script>try{window.__jeLang=localStorage.getItem('je-lang')==='en'?'en':'es';document.documentElement.lang=window.__jeLang;}catch(e){window.__jeLang='es';}</script>
-<script>
+  </section>
+<section id="calendario">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Calendario</span>
+        <h2>La agenda, <span class="gold">día a día</span></h2>
+        <p>Pulsa un día y elige la fiesta: cada una te lleva directa a comprar su entrada en Fourvenues, sin pasar por la página general. El domingo 20 hay tardeo y noche; el 27 de diciembre y el 3 de enero no hay sesión publicada.</p>
+      </div>
+      <p class="cal-month">Diciembre <em>de 2026</em> · 1 y 7 de enero</p>
+      <div class="cal-dow" aria-hidden="true"><span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span></div>
+      <div class="cal-grid" id="calGrid" role="group" aria-label="Calendario de diciembre de 2026 y principios de enero de 2027"></div>
+      <div class="cal-panel" id="calPanel" aria-live="polite"></div>
+    </div>
+  </section></main><footer style="border-top:1px solid var(--line-soft);padding:1.3rem;text-align:center;color:var(--muted);font-size:.75rem;letter-spacing:.1em"><a href="index.html" style="color:inherit;text-decoration:none">JOY ESLAVA · MADRID</a></footer><script>try{window.__jeLang=localStorage.getItem('je-lang')==='en'?'en':'es';document.documentElement.lang=window.__jeLang;}catch(e){window.__jeLang='es';}</script><script>
 (function(){
   /* Fecha de corte de la agenda: la noche de ayer sigue visible hasta
      las 07:00 (la fiesta puede seguir en marcha); después, fuera. */
@@ -2440,6 +2439,1252 @@
 })();
 </script>
 <script>
+(function(){
+  "use strict";
+  var FV = 'https://site.fourvenues.com/es/andresfbgo';
+
+  /* ================= CALENDARIO DICIEMBRE 2026 + 1 Y 7 ENE ================= */
+  var FLY = 'assets/flyers/';
+  var EVENTS = {
+    20: [ { t:'Tardeo Million Dollar Retro', h:'17:00', img:'million-dollar-20.jpg', fv:'0E7P' },
+          { t:'Domingo La Beata', h:'23:00', img:'beata-20.jpg', fv:'AQ4E' } ],
+    22: [ { t:'Martes Joy Eslava', h:'00:00', fv:'AH3U' } ],
+    23: [ { t:'Miércoles Joy Eslava', h:'23:00', fv:'NR5C' } ],
+    24: [ { t:'Nochebuena Joy Eslava', h:'01:00', img:'nochebuena.jpg', fv:'J069' } ],
+    25: [ { t:'Tardeo de Navidad — Welcome 80s 90s', h:'18:30', img:'tardeo.jpg', fv:'E1DC' },
+          { t:'Bellaqueo Lab x Joy Eslava', h:'00:00', img:'bellaqueo25.jpg', fv:'UNG9' },
+          { t:'Viernes Joy Eslava', h:'00:00', fv:'6ETF' } ],
+    26: [ { t:'Sábado Joy Eslava', h:'00:00', fv:'87CQ' } ],
+    30: [ { t:'Miércoles Joy Eslava', h:'23:00', fv:'QXVH' } ],
+    31: [ { t:'Nochevieja Joy Eslava — Bellaqueo', h:'01:00', img:'nochevieja-dorado.jpg', fv:'O5OS' },
+          { t:'Nochevieja Joy Eslava', h:'01:00', img:'nochevieja.jpg', fv:'VSI9' } ]
+  };
+  var JAN = {
+    1: [ { t:'Viernes Joy Eslava', h:'00:00', fv:'8MYT' } ],
+    7: [ { t:'Jueves Joy Eslava', h:'00:00', fv:'KKB1' } ]
+  };
+  var FEST = { 24:true, 31:true };
+
+  var grid = document.getElementById('calGrid');
+  var panel = document.getElementById('calPanel');
+  var selectedDay = null; // 'd9' ... 'd31' or 'j1'
+
+  function dayLabel(key){
+    if (key.charAt(0) === 'j') {
+      var jd = parseInt(key.slice(1), 10);
+      var jf = new Date(2027, 0, jd);
+      var js = jf.toLocaleDateString('es-ES', { weekday:'long', day:'numeric', month:'long' });
+      return js.charAt(0).toUpperCase() + js.slice(1);
+    }
+    var d = parseInt(key.slice(1), 10);
+    var fecha = new Date(2026, 11, d);
+    var s = fecha.toLocaleDateString('es-ES', { weekday:'long', day:'numeric', month:'long' });
+    return s.charAt(0).toUpperCase() + s.slice(1);
+  }
+  function eventsFor(key){
+    if (key.charAt(0) === 'j') return JAN[parseInt(key.slice(1), 10)] || null;
+    return EVENTS[parseInt(key.slice(1), 10)] || null;
+  }
+  function keyDate(key){
+    return key.charAt(0) === 'j' ? new Date(2027, 0, parseInt(key.slice(1), 10))
+                                 : new Date(2026, 11, parseInt(key.slice(1), 10));
+  }
+  function keyPast(key){
+    var d = keyDate(key);
+    var iso = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+    return !!(window.JE_isPastDate && window.JE_isPastDate(iso));
+  }
+  function shortName(t){
+    return t.replace(/^Tardeo Million Dollar Retro$/, 'Million Dollar').replace(/^Domingo La Beata$/, 'La Beata').replace(/ x Joy Eslava$/, '').replace(/ — .*$/, '').replace(/^(Martes|Miércoles|Jueves|Viernes|Sábado|Domingo) Joy Eslava$/, '$1');
+  }
+  function flyerCellHTML(ev, key){
+    if (ev.img) return '<span class="cal-flyer"><img src="' + FLY + 'thumb/' + ev.img + '" alt="Flyer de ' + ev.t + '" loading="lazy" decoding="async" /></span>';
+    return '<span class="cal-noflyer" aria-hidden="true"><span class="nf-joy">Joy</span>'
+      + '<span class="nf-name">' + shortName(ev.t) + '</span>'
+      + '<span class="nf-day">' + dayLabel(key).split(' de ')[0] + '</span></span>';
+  }
+  function flyerRowHTML(ev){
+    if (ev.img) return '<img src="' + FLY + ev.img + '" alt="Flyer de ' + ev.t + '" loading="lazy" decoding="async" />';
+    return '<span class="cal-row-noflyer" aria-hidden="true"><span class="nf-joy">Joy</span>'
+      + '<span class="nf-name">' + shortName(ev.t) + '</span></span>';
+  }
+  function renderPanel(){
+    var evs = eventsFor(selectedDay);
+    if (!evs) { panel.innerHTML = ''; return; }
+    var isFest = selectedDay === 'd24' || selectedDay === 'd31';
+    var past = keyPast(selectedDay);
+    var html = '<h3>' + dayLabel(selectedDay) + (isFest ? ' · <span class="fest-name">' + (selectedDay === 'd24' ? 'Nochebuena' : 'Nochevieja') + '</span>' : '') + (past ? ' · <span class="fest-name">ya celebrada</span>' : '') + '</h3><div class="cal-rows">';
+    evs.forEach(function(ev){
+      var inner = flyerRowHTML(ev)
+        + '<span class="cal-row-in"><strong>' + ev.t + '</strong><span>desde las ' + ev.h + (selectedDay === 'd24' ? ' · noche del 24 al 25' : selectedDay === 'd31' ? ' · noche del 31 al 1' : selectedDay === 'j1' ? ' · noche del 1 al 2' : selectedDay === 'j7' ? ' · noche del 7 al 8' : '') + '</span></span>'
+        + (past ? '<span class="cal-row-go past-go">Ya celebrada</span>' : '<span class="cal-row-go">Comprar entrada →</span>');
+      html += past
+        ? '<div class="cal-row past">' + inner + '</div>'
+        : '<a class="cal-row" href="' + (ev.fv ? FV + '/events/' + ev.fv : FV) + '" target="_blank" rel="noopener noreferrer" aria-label="Comprar entrada para ' + ev.t + ' en Fourvenues">' + inner + '</a>';
+    });
+    html += '</div>';
+    panel.innerHTML = html;
+  }
+  function selectDay(key, cell){
+    if (!eventsFor(key)) return; /* los días vacíos no cambian la selección */
+    selectedDay = key;
+    Array.prototype.forEach.call(grid.querySelectorAll('.cal-cell.sel'), function(c){ c.classList.remove('sel'); c.removeAttribute('aria-current'); });
+    if (cell) { cell.classList.add('sel'); cell.setAttribute('aria-current', 'date'); }
+    renderPanel();
+  }
+  function buildCalendar(){
+    if (!grid) return;
+    var frag = document.createDocumentFragment();
+    function blankCell(){
+      var d = document.createElement('div');
+      d.className = 'cal-cell blank'; d.setAttribute('aria-hidden', 'true');
+      return d;
+    }
+    function dayCell(key, num, evs, fest){
+      if (!evs) {
+        var d = document.createElement('div');
+        d.className = 'cal-cell empty';
+        d.innerHTML = '<span class="cal-num">' + num + '</span>';
+        return d;
+      }
+      var b = document.createElement('button');
+      b.type = 'button';
+      var today0 = new Date(); today0.setHours(0, 0, 0, 0);
+      b.className = 'cal-cell has-ev' + (fest ? ' fest' : '') + (keyPast(key) ? ' past' : '') + (keyDate(key).getTime() === today0.getTime() ? ' today' : '');
+      b.setAttribute('data-day', key);
+      b.setAttribute('aria-label', dayLabel(key) + (keyPast(key) ? ' (ya celebrada)' : '') + ': ' + evs.map(function(e){ return e.t + ' a las ' + e.h; }).join('; '));
+      b.innerHTML = '<span class="cal-num">' + num + '</span>'
+        + flyerCellHTML(evs[0], key)
+        + '<span class="cal-ev-t">' + evs[0].t.replace(/ x Joy Eslava.*$/, '').replace(/ Joy Eslava.*$/, '').replace(/ — .*$/, '').replace(/^Martes$/, 'Mar').replace(/^Miércoles$/, 'Mié').replace(/^Jueves$/, 'Jue').replace(/^Viernes$/, 'Vie').replace(/^Sábado$/, 'Sáb').replace(/^Domingo$/, 'Dom') + '</span>'
+        + '<span class="cal-ev-h">' + evs[0].h + '</span>';
+      b.addEventListener('click', function(){ selectDay(key, b); });
+      return b;
+    }
+    /* Diciembre de 2026 empieza en martes: una celda en blanco para el lunes */
+    frag.appendChild(blankCell());
+    for (var d = 1; d <= 31; d++) {
+      frag.appendChild(dayCell('d' + d, d, EVENTS[d] || null, !!FEST[d]));
+    }
+    /* Enero de 2027: sesión el viernes 1 y el jueves 7; el domingo 3
+       y el resto de días de esa semana no tienen sesión publicada */
+    for (var j = 1; j <= 7; j++) {
+      frag.appendChild(dayCell('j' + j, j, JAN[j] || null, false));
+    }
+    frag.appendChild(blankCell());
+    frag.appendChild(blankCell());
+    frag.appendChild(blankCell());
+    grid.appendChild(frag);
+    var keys = Object.keys(EVENTS).map(function(d){ return 'd' + d; }).concat(['j1', 'j7']);
+    var nextKey = null;
+    for (var ki = 0; ki < keys.length; ki++) { if (!keyPast(keys[ki])) { nextKey = keys[ki]; break; } }
+    if (!nextKey) nextKey = 'j7';
+    selectDay(nextKey, grid.querySelector('[data-day="' + nextKey + '"]'));
+  }
+  buildCalendar();
+
+  /* ================= MAPA DE RESERVADOS (plano oficial) ================= */
+  /* Disposición según el plano oficial anotado por la sala: la planta baja
+     lleva solo escenario, cabina y pista. Los palcos y VIP de los lados son
+     balcones en altura: códigos 1xx en la Planta 1 y códigos 2xx en la
+     Planta 2. GHOST son zonas (no mesas sueltas) y se eligen como zona;
+     GHOST 1 queda entre ambas plantas, junto a VIP 108 (Planta 1) y
+     VIP 209 (Planta 2). */
+  var ZONES = [
+    { id:'esc',    name:'Planta baja · Escenario', color:'#e8641c', tables:[
+      { code:'ESC 01' }, { code:'ESC 02' }, { code:'ESC 03' }, { code:'ESC 04' },
+      { code:'ESC 05' }, { code:'ESC 06' }, { code:'ESC 07' } ] },
+    { id:'pista',  name:'Planta baja · Pista', color:'#d8404c', tables:[
+      { code:'PISTA 01' }, { code:'PISTA 02' }, { code:'PISTA 03' }, { code:'PISTA 04' },
+      { code:'PISTA 05 Entrada' }, { code:'PISTA 06 Entrada' } ] },
+    { id:'palco1', name:'Planta 1 · Palcos', color:'#d9a441', tables:[
+      { code:'PALCO 100' }, { code:'PALCO 101' }, { code:'PALCO 102' }, { code:'PALCO 103' },
+      { code:'PALCO 105' }, { code:'PALCO 107' } ] },
+    { id:'vip1',   name:'Planta 1 · Mesas VIP', color:'#f0ead8', tables:[
+      { code:'VIP 101' }, { code:'VIP 103' }, { code:'VIP 103 Chill' },
+      { code:'VIP 104 Chill' }, { code:'VIP 105' }, { code:'VIP 107' }, { code:'VIP 108' } ] },
+    { id:'ghost1', name:'Ghost 1 · Entre Planta 1 y 2', color:'#9aa0a6', tables:[
+      { code:'GHOST 1' } ] },
+    { id:'anf1',   name:'Planta 1 · Anfiteatro 1', color:'#d9a441', tables:[
+      { code:'ANF 101' }, { code:'ANF 102' }, { code:'ANF 103' }, { code:'ANF 104' } ] },
+    { id:'palco2', name:'Planta 2 · Palcos', color:'#b98a2e', tables:[
+      { code:'PALCO 201' }, { code:'PALCO 202' }, { code:'PALCO 203' },
+      { code:'PALCO 204 Izquierda' }, { code:'PALCO 204 Derecha' },
+      { code:'PALCO 205' }, { code:'PALCO 206' }, { code:'PALCO 207' } ] },
+    { id:'vip2',   name:'Planta 2 · Mesas VIP', color:'#f0ead8', tables:[
+      { code:'VIP 201' }, { code:'VIP 202' }, { code:'VIP 203' }, { code:'VIP 204' }, { code:'VIP 205' },
+      { code:'VIP 206' }, { code:'VIP 207' }, { code:'VIP 208' }, { code:'VIP 209' } ] },
+    { id:'ghost2', name:'Planta 2 · Zonas Ghost', color:'#9aa0a6', tables:[
+      { code:'GHOST 2' }, { code:'GHOST 3' } ] },
+    { id:'anf2',   name:'Planta 2 · Anfiteatro 2', color:'#b98a2e', tables:[
+      { code:'ANF 201' }, { code:'ANF 202' }, { code:'ANF 203' }, { code:'ANF 204' } ] }
+  ];
+  var ALL = [];
+  ZONES.forEach(function(z){ z.tables.forEach(function(t){ t.zone = z; ALL.push(t); }); });
+  var selected = {}; /* code -> true */
+  var chipEls = {};
+
+  var groupsEl = document.getElementById('tableGroups');
+  var zonesEl = document.getElementById('zoneRows');
+  var selListEl = document.getElementById('selList');
+  var selEmptyEl = document.getElementById('selEmpty');
+
+  ZONES.forEach(function(z){
+    var g = document.createElement('div');
+    g.className = 'tgroup';
+    var free = document.createElement('span');
+    free.className = 'z-free'; free.id = 'free-' + z.id;
+    var h = document.createElement('h4');
+    h.innerHTML = '<span class="dotc" style="background:' + z.color + '"></span>' + z.name;
+    h.appendChild(free);
+    g.appendChild(h);
+    var chips = document.createElement('div');
+    chips.className = 'chips';
+    z.tables.forEach(function(t){
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'chip'; b.textContent = t.code;
+      b.setAttribute('aria-pressed', 'false');
+      b.setAttribute('data-code', t.code);
+      b.addEventListener('click', function(){ toggleTable(t.code); });
+      chips.appendChild(b);
+      chipEls[t.code] = b;
+    });
+    g.appendChild(chips);
+    groupsEl.appendChild(g);
+
+    var row = document.createElement('div');
+    row.className = 'zone-row';
+    row.innerHTML = '<span class="zone-bar" style="background:' + z.color + '"></span>'
+      + '<span class="z-name">' + z.name + '</span>'
+      + '<span class="z-free" id="zfree-' + z.id + '"></span>';
+    zonesEl.appendChild(row);
+  });
+
+  var onSelectionChange = function(){};
+  function selCount(){ return Object.keys(selected).length; }
+  function refreshSelectionUI(){
+    var n = selCount();
+    var cntEl = document.getElementById('cntElegidas');
+    if (cntEl) cntEl.textContent = n;
+    ZONES.forEach(function(z){
+      var libres = z.tables.filter(function(t){ return !selected[t.code]; }).length;
+      var txt = z.tables.length + (z.tables.length === 1 ? ' mesa' : ' mesas');
+      var a = document.getElementById('free-' + z.id); if (a) a.textContent = txt;
+      var b = document.getElementById('zfree-' + z.id); if (b) b.textContent = txt;
+    });
+    ALL.forEach(function(t){
+      var c = chipEls[t.code];
+      if (c) c.setAttribute('aria-pressed', selected[t.code] ? 'true' : 'false');
+    });
+    selListEl.innerHTML = '';
+    ALL.forEach(function(t){
+      if (!selected[t.code]) return;
+      var s = document.createElement('span');
+      s.className = 'sel-chip';
+      s.innerHTML = '<span></span>';
+      s.firstChild.textContent = t.code;
+      var x = document.createElement('button');
+      x.type = 'button'; x.textContent = '×';
+      x.setAttribute('aria-label', 'Quitar ' + t.code + ' de la selección');
+      x.addEventListener('click', function(){ toggleTable(t.code, false); });
+      s.appendChild(x);
+      selListEl.appendChild(s);
+    });
+    selEmptyEl.style.display = n ? 'none' : '';
+    onSelectionChange();
+    updateVipUI();
+  }
+  function toggleTable(code, force){
+    var on = typeof force === 'boolean' ? force : !selected[code];
+    if (on) selected[code] = true; else delete selected[code];
+    refreshSelectionUI();
+  }
+
+  /* ================= SOLICITUD VIP (evento, personas, WhatsApp) ================= */
+  var VIP_EVENTS = [
+    ['Dom 20 dic — Tardeo Million Dollar Retro', '2026-12-20', '0E7P'],
+    ['Dom 20 dic — Domingo La Beata', '2026-12-20', 'AQ4E'],
+    ['Mar 22 dic — Martes Joy Eslava', '2026-12-22', 'AH3U'],
+    ['Mié 23 dic — Miércoles Joy Eslava', '2026-12-23', 'NR5C'],
+    ['Jue 24 dic — Nochebuena · Bellaqueo Lab (noche del 24 al 25)', '2026-12-24', 'J069'],
+    ['Vie 25 dic — Tardeo Navidad 80s 90s', '2026-12-25', 'E1DC'],
+    ['Vie 25 dic — Bellaqueo Lab', '2026-12-25', 'UNG9'],
+    ['Vie 25 dic — Viernes Joy Eslava · Navidad', '2026-12-25', '6ETF'],
+    ['Sáb 26 dic — Sábado Joy Eslava', '2026-12-26', '87CQ'],
+    ['Mié 30 dic — Miércoles Joy Eslava', '2026-12-30', 'QXVH'],
+    ['Jue 31 dic — Nochevieja · Bellaqueo Lab (noche del 31 al 1)', '2026-12-31', 'O5OS'],
+    ['Jue 31 dic — Nochevieja Joy Eslava (noche del 31 al 1)', '2026-12-31', 'VSI9'],
+    ['Vie 1 ene — Viernes Joy Eslava (noche del 1 al 2)', '2027-01-01', '8MYT'],
+    ['Jue 7 ene — Jueves Joy Eslava (noche del 7 al 8)', '2027-01-07', 'KKB1'],
+    ['Otra fecha / Por confirmar', null, null]
+  ].filter(function(e){ return !e[1] || !(window.JE_isPastDate && window.JE_isPastDate(e[1])); });
+  var vipEventEl = document.getElementById('vipEvent');
+  var vipPeople = '5–6';
+  var vipBottles = []; /* [{n, p}] sincronizadas desde la carta */
+  if (vipEventEl) {
+    VIP_EVENTS.forEach(function(entry){
+      var o = document.createElement('option');
+      o.value = entry[0]; o.textContent = entry[0];
+      if (entry[2]) o.setAttribute('data-fv', entry[2]);
+      vipEventEl.appendChild(o);
+    });
+    vipEventEl.addEventListener('change', updateVipUI);
+  }
+  var pplWrap = document.getElementById('vipPeople');
+  if (pplWrap) {
+    Array.prototype.forEach.call(pplWrap.querySelectorAll('button'), function(b){
+      b.addEventListener('click', function(){
+        vipPeople = b.getAttribute('data-ppl');
+        Array.prototype.forEach.call(pplWrap.querySelectorAll('button'), function(x){
+          x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+        });
+        updateVipUI();
+      });
+    });
+  }
+  function vipLang(){ return document.documentElement.lang === 'en' ? 'en' : 'es'; }
+  function vipFvUrl(){
+    var opt = vipEventEl && vipEventEl.options[vipEventEl.selectedIndex];
+    var code = opt ? opt.getAttribute('data-fv') : null;
+    return code ? 'https://site.fourvenues.com/es/andresfbgo/events/' + code
+                : 'https://site.fourvenues.com/es/andresfbgo';
+  }
+  function vipMessage(){
+    var ev = vipEventEl ? vipEventEl.value : 'Otra fecha / Por confirmar';
+    var tables = Object.keys(selected);
+    if (vipLang() === 'en') {
+      var en = ['Hi, I would like to request a VIP table at Joy Eslava.'];
+      en.push('Event: ' + ev);
+      en.push('People: ' + vipPeople);
+      en.push('Tables: ' + (tables.length ? tables.join(', ') : 'to choose with you'));
+      if (vipBottles.length) en.push('Bottles: ' + vipBottles.map(function(b){ return b.n; }).join(', '));
+      en.push('Could you confirm availability? Thanks.');
+      return en.join('\n');
+    }
+    var lines = ['Hola, quiero solicitar una mesa VIP en Joy Eslava.'];
+    lines.push('Evento: ' + ev);
+    lines.push('Personas: ' + vipPeople);
+    lines.push('Mesas: ' + (tables.length ? tables.join(', ') : 'a elegir con vosotros'));
+    if (vipBottles.length) {
+      lines.push('Botellas: ' + vipBottles.map(function(b){ return b.n + ' (' + b.p + ' \u20ac)'; }).join(', '));
+    }
+    lines.push('\u00bfMe confirm\u00e1is disponibilidad? Gracias.');
+    return lines.join('\n');
+  }
+  function shareMessage(){
+    var ev = vipEventEl ? vipEventEl.value : 'Otra fecha / Por confirmar';
+    var tables = Object.keys(selected);
+    if (vipLang() === 'en') {
+      var en = ['Plan: Joy Eslava (Teatro Eslava, Calle del Arenal 11, Madrid · Metro Sol)'];
+      en.push(ev + ' · ' + vipPeople + ' people');
+      en.push(tables.length ? 'Tables we like: ' + tables.join(', ') : 'VIP table to choose together');
+      if (vipBottles.length) en.push('Bottles: ' + vipBottles.map(function(b){ return b.n; }).join(', '));
+      en.push('Tickets and guest list for this night: ' + vipFvUrl());
+      en.push('Tables are confirmed on WhatsApp: +34 658 275 490');
+      return en.join('\n');
+    }
+    var lines = ['Plan: Joy Eslava (Teatro Eslava, C/ del Arenal 11, Madrid · Metro Sol)'];
+    lines.push(ev + ' · ' + vipPeople + ' personas');
+    lines.push(tables.length ? 'Mesas que nos gustan: ' + tables.join(', ') : 'Mesa VIP por elegir entre todos');
+    if (vipBottles.length) lines.push('Botellas: ' + vipBottles.map(function(b){ return b.n; }).join(', '));
+    lines.push('Entradas y lista de esta noche: ' + vipFvUrl());
+    lines.push('Las mesas se confirman por WhatsApp: 658 275 490');
+    return lines.join('\n');
+  }
+  function updateVipUI(){
+    var waBtn = document.getElementById('vipWaBtn');
+    if (waBtn) waBtn.href = 'https://wa.me/34658275490?text=' + encodeURIComponent(vipMessage());
+    var fvLink = document.getElementById('vipFvLink');
+    if (fvLink) fvLink.href = vipFvUrl();
+    var wrap = document.getElementById('vipBottlesWrap');
+    var list = document.getElementById('vipBottles');
+    if (wrap && list) {
+      list.innerHTML = '';
+      vipBottles.forEach(function(b){
+        var li = document.createElement('li');
+        var nm = document.createElement('span'); nm.textContent = b.n;
+        var pr = document.createElement('b'); pr.textContent = b.p.toLocaleString('es-ES') + ' €';
+        li.appendChild(nm); li.appendChild(pr);
+        list.appendChild(li);
+      });
+      wrap.hidden = !vipBottles.length;
+    }
+  }
+  window.JE_setBottles = function(list){
+    vipBottles = (list || []).slice();
+    updateVipUI();
+  };
+  var copyBtn = document.getElementById('vipCopyBtn');
+  if (copyBtn) copyBtn.addEventListener('click', function(){
+    var txt = vipMessage();
+    var old = copyBtn.textContent;
+    var timer = null;
+    function feedback(ok){
+      copyBtn.textContent = ok
+        ? (vipLang() === 'en' ? 'Copied!' : '\u00a1Copiado!')
+        : (vipLang() === 'en' ? 'Could not copy' : 'No se pudo copiar');
+      clearTimeout(timer);
+      timer = setTimeout(function(){ copyBtn.textContent = old; }, 2200);
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = txt; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta); feedback(ok);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function(){ feedback(true); }, fallback);
+    } else { fallback(); }
+  });
+  var shareBtn = document.getElementById('vipShareBtn');
+  if (shareBtn) shareBtn.addEventListener('click', function(){
+    var txt = shareMessage();
+    var title = vipLang() === 'en' ? 'VIP plan at Joy Eslava' : 'Plan VIP en Joy Eslava';
+    if (navigator.share) { navigator.share({ title: title, text: txt }).catch(function(){}); }
+    else { window.open('https://wa.me/?text=' + encodeURIComponent(txt), '_blank', 'noopener,noreferrer'); }
+  });
+  document.addEventListener('je:lang', function(){ updateVipUI(); });
+
+  /* Tarjetas de la agenda: insignia Próxima noche / Esta noche, etiqueta
+     Alta demanda (24 y 31), botón Compartir y Mesa VIP que baja a
+     Reservados y preselecciona ese evento en la solicitud */
+  (function enhanceCards(){
+    var cards = Array.prototype.slice.call(document.querySelectorAll('#eventGrid .card'));
+    if (!cards.length) return;
+    var today = new Date(); today.setHours(0, 0, 0, 0);
+    var nextMarked = false;
+    function normTxt(t){
+      return (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+        .replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+    }
+    cards.forEach(function(card){
+      var numEl = card.querySelector('.dnum');
+      var dmyEl = card.querySelector('.dmy');
+      if (!numEl || !dmyEl) return;
+      var dayNum = parseInt(numEl.textContent, 10);
+      var isEne = /Ene/.test(dmyEl.textContent);
+      var d = new Date(isEne ? 2027 : 2026, isEne ? 0 : 11, dayNum);
+      var imgBox = card.querySelector('.card-img');
+      if (!nextMarked && d >= today && imgBox) {
+        nextMarked = true;
+        var badge = document.createElement('span');
+        badge.className = 'badge-next';
+        var horaCard = card.querySelector('.card-time');
+        var esTardeo = horaCard && /^(1[0-9]|20):/.test(horaCard.textContent.replace(/\s+/g, ' ').trim());
+        badge.textContent = d.getTime() === today.getTime() ? (esTardeo ? 'Hoy' : 'Esta noche') : 'Próxima noche';
+        imgBox.appendChild(badge);
+      }
+      if (!isEne && (dayNum === 24 || dayNum === 31)) {
+        var dem = document.createElement('p');
+        dem.className = 'demand';
+        dem.textContent = 'Alta demanda';
+        var body = card.querySelector('.card-body');
+        var time = card.querySelector('.card-time');
+        if (body) body.insertBefore(dem, time ? time.nextSibling : body.firstChild);
+      }
+      var actions = card.querySelector('.card-actions');
+      if (!actions) return;
+      var h3 = card.querySelector('h3');
+      var title = h3 ? h3.textContent : 'Joy Eslava';
+      var mesaBtn = null;
+      Array.prototype.forEach.call(actions.querySelectorAll('a'), function(a){
+        if (/Mesa VIP/.test(a.textContent)) mesaBtn = a;
+      });
+      if (mesaBtn && vipEventEl) {
+        mesaBtn.setAttribute('href', '#reservados');
+        mesaBtn.addEventListener('click', function(){
+          var keyDay = dayNum + ' ' + (isEne ? 'ene' : 'dic');
+          var keyTitle = normTxt(title).split(' ').slice(0, 3).join(' ');
+          var opts = vipEventEl.options;
+          for (var i = 0; i < opts.length; i++) {
+            var ov = normTxt(opts[i].value);
+            if (ov.indexOf(keyDay) !== -1 && ov.indexOf(keyTitle) !== -1) { vipEventEl.value = opts[i].value; break; }
+          }
+          updateVipUI();
+        });
+      }
+      var sh = document.createElement('button');
+      sh.type = 'button'; sh.className = 'btn-share'; sh.textContent = 'Compartir';
+      sh.setAttribute('aria-label', 'Compartir ' + title);
+      sh.addEventListener('click', function(){
+        var ticketA = actions.querySelector('a[href*="fourvenues.com"]');
+        var txt = title + ' en Joy Eslava (Teatro Eslava, C/ del Arenal 11, Madrid). Entradas y listas de esta noche: ' + (ticketA ? ticketA.href : 'https://site.fourvenues.com/es/andresfbgo');
+        if (navigator.share) { navigator.share({ title: 'Joy Eslava', text: txt }).catch(function(){}); }
+        else { window.open('https://wa.me/?text=' + encodeURIComponent(txt), '_blank', 'noopener,noreferrer'); }
+      });
+      actions.appendChild(sh);
+    });
+  })();
+
+  refreshSelectionUI();
+
+  /* ================= MODELO 3D ================= */
+  var tip = document.getElementById('sala3dTip');
+  function show3dError(){
+    var e = document.getElementById('sala3dErr');
+    if (e) e.style.display = 'flex';
+    if (tip) tip.style.display = 'none';
+  }
+  /* Carga perezosa de Three.js (r187, CDN jsDelivr): solo cuando el
+     visor se acerca a pantalla, nunca en la carga inicial de la página. */
+  var sala3dStarted = false;
+  var pendingView = 'general';
+  var viewApi = null;
+  function startSala3D(){
+    if (sala3dStarted) return;
+    sala3dStarted = true;
+    import('https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js')
+      .then(function(THREE){
+        try { initSala3D(THREE); } catch (err) { show3dError(); }
+      })
+      .catch(function(){ show3dError(); });
+  }
+  var fallbackForm = document.getElementById('fallbackZonas');
+  if (fallbackForm) fallbackForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var f = new FormData(fallbackForm);
+    var t = 'Hola, quiero mesa VIP en Joy Eslava. Zona: ' + f.get('zona') + '. Fecha: ' + f.get('fecha') + '. Somos ' + f.get('personas') + ' personas.';
+    window.open('https://wa.me/34658275490?text=' + encodeURIComponent(t), '_blank', 'noopener,noreferrer');
+  });
+  var reservadosSec = document.getElementById('reservados');
+  if (window.IntersectionObserver && reservadosSec) {
+    var io3d = new IntersectionObserver(function(en){
+      if (en[0].isIntersecting) { startSala3D(); io3d.disconnect(); }
+    }, { rootMargin: '200px' });
+    io3d.observe(reservadosSec);
+  } else { startSala3D(); }
+
+  /* Botones de cámara rápida: General, Escenario, Planta Baja, Planta 1, Planta 2 */
+  var camBtns = Array.prototype.slice.call(document.querySelectorAll('.cam-btns button'));
+  camBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      camBtns.forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      pendingView = b.getAttribute('data-view');
+      if (viewApi) viewApi(pendingView);
+      startSala3D();
+    });
+  });
+  /* Vista desde tu mesa: mover la cámara del 3D a la zona elegida */
+  window.JE_setView = function(name){
+    pendingView = name;
+    camBtns.forEach(function(x){ x.setAttribute('aria-pressed', x.getAttribute('data-view') === name ? 'true' : 'false'); });
+    if (viewApi) viewApi(name);
+    startSala3D();
+  };
+
+  function initSala3D(THREE){
+    if (!THREE) { show3dError(); return; }
+    var container = document.getElementById('sala3d');
+    if (!container) return;
+    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var finePointer = !!(window.matchMedia && window.matchMedia('(pointer: fine)').matches);
+    var coarsePointer = !!(window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+    var isMobile = window.innerWidth < 768 || coarsePointer;
+
+    var scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x070606);
+    scene.fog = new THREE.Fog(0x070606, 42, 78);
+
+    var camera = new THREE.PerspectiveCamera(42, 1, 0.1, 140);
+    /* Vista inicial desde el escenario: pista en el centro y, al fondo,
+       los dos anfiteatros apilados como balcones. */
+    camera.position.set(14.5, 12.5, -19.5);
+
+    var renderer = new THREE.WebGLRenderer({ antialias: !isMobile });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, isMobile ? 1.5 : 2));
+    renderer.shadowMap.enabled = !isMobile;
+    renderer.shadowMap.type = THREE.PCFShadowMap;
+    try {
+      if ('outputColorSpace' in renderer && THREE.SRGBColorSpace) renderer.outputColorSpace = THREE.SRGBColorSpace;
+      else if (THREE.sRGBEncoding) renderer.outputEncoding = THREE.sRGBEncoding;
+    } catch (e) {}
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.12;
+    container.appendChild(renderer.domElement);
+
+    /* Controles orbitales propios: giro completo de 360° alrededor de
+       toda la sala, sin límite de azimut, para poder ver también el
+       escenario, su pantalla y su frente desde la pista. Zoom con rueda
+       o pellizco, transición suave hacia los objetivos (damping). */
+    var orbit = {
+      target: new THREE.Vector3(0, 2.2, 0.8),
+      theta: 0, phi: 1.18, radius: 27,
+      gTheta: 0, gPhi: 1.18, gRadius: 27,
+      gTarget: new THREE.Vector3(0, 2.2, 0.8)
+    };
+    (function(){
+      var off = camera.position.clone().sub(orbit.target);
+      orbit.radius = orbit.gRadius = off.length();
+      orbit.phi = orbit.gPhi = Math.acos(Math.min(1, Math.max(-1, off.y / orbit.radius)));
+      orbit.theta = orbit.gTheta = Math.atan2(off.x, off.z);
+    })();
+    var spin = !reduced;
+    var exploring = !coarsePointer; /* en móvil se entra con el botón Explorar 3D */
+    var el = renderer.domElement;
+    el.style.touchAction = coarsePointer ? 'pan-y' : 'none';
+    function applyOrbit(){
+      var sp = Math.sin(orbit.phi);
+      camera.position.set(
+        orbit.target.x + orbit.radius * sp * Math.sin(orbit.theta),
+        orbit.target.y + orbit.radius * Math.cos(orbit.phi),
+        orbit.target.z + orbit.radius * sp * Math.cos(orbit.theta)
+      );
+      camera.lookAt(orbit.target);
+    }
+    var pointers = {};
+    var pinchDist = 0;
+    el.addEventListener('pointerdown', function(ev){
+      spin = false;
+      pointers[ev.pointerId] = { x: ev.clientX, y: ev.clientY };
+      var ks = Object.keys(pointers);
+      if (ks.length === 2) {
+        var pa = pointers[ks[0]], pb = pointers[ks[1]];
+        pinchDist = Math.hypot(pa.x - pb.x, pa.y - pb.y);
+      }
+      try { el.setPointerCapture(ev.pointerId); } catch (e) {}
+    });
+    el.addEventListener('pointermove', function(ev){
+      var p = pointers[ev.pointerId];
+      if (!p) return;
+      var dx = ev.clientX - p.x, dy = ev.clientY - p.y;
+      p.x = ev.clientX; p.y = ev.clientY;
+      var ks = Object.keys(pointers);
+      if (ks.length === 2) {
+        var pa = pointers[ks[0]], pb = pointers[ks[1]];
+        var nd = Math.hypot(pa.x - pb.x, pa.y - pb.y);
+        if (pinchDist > 0 && nd > 0) orbit.gRadius = Math.min(42, Math.max(11, orbit.gRadius * (pinchDist / nd)));
+        pinchDist = nd;
+        return;
+      }
+      if (!exploring) return;
+      orbit.gTheta -= dx * 0.0052;
+      orbit.gPhi = Math.min(1.54, Math.max(0.12, orbit.gPhi - dy * 0.0042));
+    });
+    function endPointer(ev){ delete pointers[ev.pointerId]; }
+    el.addEventListener('pointerup', endPointer);
+    el.addEventListener('pointercancel', endPointer);
+    var wheelZoom = false;
+    el.addEventListener('pointerdown', function(){ wheelZoom = true; });
+    el.addEventListener('pointerleave', function(){ wheelZoom = false; });
+    el.addEventListener('wheel', function(ev){
+      if (!exploring || !(wheelZoom || ev.ctrlKey)) return;
+      ev.preventDefault();
+      spin = false;
+      orbit.gRadius = Math.min(42, Math.max(11, orbit.gRadius * Math.exp(ev.deltaY * 0.0011)));
+    }, { passive: false });
+
+    /* Vistas rápidas de cámara, con transición suave */
+    /* Las cámaras rápidas miran desde el lado abierto de la sala (el del
+       escenario, al norte) o desde dentro: la pared curva del fondo
+       taparía la vista si la cámara quedara al sur, fuera de la sala.
+       La de Escenario se planta en la pista, frente a la tarima, sin
+       meterse en la losa del balcón de Planta 1. */
+    var VIEWS = {
+      general:   { pos: [14.5, 12.5, -19.5], tgt: [0, 2.2, 0.8] },
+      escenario: { pos: [0, 3.0, 5.4],      tgt: [0, 2.2, -9.4] },
+      baja:      { pos: [0, 5.2, -7.6],     tgt: [0, 0.6, 2.5] },
+      p1:        { pos: [13.5, 11, -15.5],  tgt: [-1.5, 3.2, 0.8] },
+      p2:        { pos: [13, 12.5, -15],    tgt: [0, 5.8, 0.5] }
+    };
+    viewApi = function(name){
+      var v = VIEWS[name]; if (!v) return;
+      spin = false;
+      var off = new THREE.Vector3(v.pos[0] - v.tgt[0], v.pos[1] - v.tgt[1], v.pos[2] - v.tgt[2]);
+      orbit.gTarget.set(v.tgt[0], v.tgt[1], v.tgt[2]);
+      orbit.gRadius = Math.min(42, Math.max(9, off.length()));
+      orbit.gPhi = Math.min(1.54, Math.max(0.12, Math.acos(Math.min(1, Math.max(-1, off.y / orbit.gRadius)))));
+      orbit.gTheta = Math.atan2(off.x, off.z);
+    };
+    if (pendingView && pendingView !== 'general') viewApi(pendingView);
+
+    /* Botón Explorar 3D (móvil): el visor arranca con scroll vertical
+       libre y solo captura el gesto al pulsar el botón */
+    var exploreBtn = document.getElementById('explore3d');
+    if (exploreBtn && coarsePointer) {
+      exploreBtn.addEventListener('click', function(){
+        exploring = !exploring;
+        el.style.touchAction = exploring ? 'none' : 'pan-y';
+        exploreBtn.textContent = exploring ? 'Salir del 3D' : 'Explorar 3D';
+        exploreBtn.setAttribute('aria-pressed', exploring ? 'true' : 'false');
+        exploreBtn.classList.toggle('on', exploring);
+        if (exploring) spin = false;
+      });
+    }
+
+    scene.add(new THREE.AmbientLight(0xffe9c4, 0.5));
+    var key = new THREE.DirectionalLight(0xfff1d6, 1.15);
+    key.position.set(10, 19, 9);
+    key.castShadow = true;
+    key.shadow.mapSize.set(isMobile ? 512 : 1024, isMobile ? 512 : 1024);
+    key.shadow.camera.left = -17; key.shadow.camera.right = 17;
+    key.shadow.camera.top = 17; key.shadow.camera.bottom = -17;
+    key.shadow.camera.far = 55;
+    scene.add(key);
+    var fill = new THREE.DirectionalLight(0xbfd0ff, 0.28);
+    fill.position.set(-11, 9, -7);
+    scene.add(fill);
+    var stageLight = new THREE.PointLight(0xff3030, 60, 28, 1.8);
+    stageLight.position.set(0, 3.6, -7.4);
+    scene.add(stageLight);
+    var pistaLight = new THREE.PointLight(0xffc873, 26, 22, 1.8);
+    pistaLight.position.set(0, 5.2, 0.6);
+    scene.add(pistaLight);
+    var anfLight = new THREE.PointLight(0xffd9a0, 18, 16, 1.8);
+    anfLight.position.set(0, 5.4, 6.6);
+    scene.add(anfLight);
+
+    var world = new THREE.Group();
+    scene.add(world);
+
+    function std(color, rough, metal, emissive, eInt){
+      return new THREE.MeshStandardMaterial({
+        color: color, roughness: rough, metalness: metal,
+        emissive: emissive || 0x000000, emissiveIntensity: eInt || 0
+      });
+    }
+    var MAT = {
+      floor: std(0x17120d, 0.9, 0.05),
+      floorEdge: std(0x8c1f28, 0.55, 0.2),
+      pista: std(0x4a0f16, 0.32, 0.15, 0x30060a, 0.7),
+      stage: std(0x20180f, 0.8, 0.05),
+      wall: std(0x14100b, 0.9, 0.05),
+      gold: std(0xc9a86a, 0.32, 0.9),
+      goldDark: std(0x8a6d35, 0.45, 0.8),
+      bar: std(0x241a10, 0.6, 0.3),
+      tier: std(0x2a2117, 0.85, 0.05),
+      tierFace: std(0x1d1712, 0.8, 0.1)
+    };
+
+    /* ============ PLANTA BAJA ============
+       La sala es ovalada: el extremo del escenario (norte, -Z) es recto
+       y el resto de la planta se cierra en una curva ovalada, como en el
+       teatro real. La pista queda en el centro del óvalo. */
+    var TOP = 0.35; /* cota de la planta baja */
+
+    /* forma en planta a partir de puntos [x, z] (el eje Y de la forma es Z) */
+    function shapeFromPoints(pts){
+      var s = new THREE.Shape();
+      s.moveTo(pts[0][0], pts[0][1]);
+      for (var i = 1; i < pts.length; i++) s.lineTo(pts[i][0], pts[i][1]);
+      s.closePath();
+      return s;
+    }
+    /* losa horizontal: la forma se extruye hacia abajo desde topY */
+    function extrudeSlab(pts, topY, thickness, mat){
+      var geo = new THREE.ExtrudeGeometry(shapeFromPoints(pts), { depth: thickness, bevelEnabled: false });
+      geo.rotateX(Math.PI / 2);
+      var m = new THREE.Mesh(geo, mat);
+      m.position.y = topY;
+      m.castShadow = true; m.receiveShadow = true;
+      world.add(m);
+      return m;
+    }
+    /* planta ovalada: lados rectos junto al escenario y semicírculo
+       ovalado al fondo (sur, +Z) */
+    function groundPoints(halfW, northZ, curveCz, curveRz){
+      var pts = [[-halfW, northZ], [halfW, northZ], [halfW, curveCz]];
+      var steps = 28;
+      for (var i = 1; i <= steps; i++) {
+        var a = (i / steps) * Math.PI;
+        pts.push([halfW * Math.cos(a), curveCz + curveRz * Math.sin(a)]);
+      }
+      return pts;
+    }
+    extrudeSlab(groundPoints(7.5, -9.5, 2.0, 6.5), TOP, 0.35, MAT.floor);
+    extrudeSlab(groundPoints(7.68, -9.68, 2.0, 6.68), 0.12, 0.12, MAT.floorEdge);
+
+    /* ---- escenario y pared de rayos rojos con logo JOY ----
+       El escenario es una tarima: su cota queda claramente por encima
+       de la planta baja y de las mesas de pista. */
+    var STAGE_H = 1.15; /* altura de la tarima sobre la planta baja */
+    var STAGE = TOP + STAGE_H; /* cota de la tarima del escenario */
+    var stagePlat = new THREE.Mesh(new THREE.BoxGeometry(13.6, STAGE_H, 3.6), MAT.stage);
+    stagePlat.position.set(0, TOP + STAGE_H / 2, -7.6);
+    stagePlat.castShadow = true; stagePlat.receiveShadow = true;
+    world.add(stagePlat);
+    /* canto dorado del frente de la tarima, para que se lea la altura */
+    var stageEdge = new THREE.Mesh(new THREE.BoxGeometry(13.6, 0.09, 0.07), MAT.gold);
+    stageEdge.position.set(0, STAGE - 0.05, -5.78);
+    world.add(stageEdge);
+    var stageEdgeLow = new THREE.Mesh(new THREE.BoxGeometry(13.6, 0.07, 0.07), MAT.goldDark);
+    stageEdgeLow.position.set(0, TOP + 0.06, -5.78);
+    world.add(stageEdgeLow);
+
+    function stageWallTexture(){
+      var c = document.createElement('canvas'); c.width = 1024; c.height = 512;
+      var g = c.getContext('2d');
+      g.fillStyle = '#170309'; g.fillRect(0, 0, 1024, 512);
+      var cx = 512, cy = 470;
+      for (var i = 0; i < 36; i++) {
+        var a0 = Math.PI + (i / 36) * Math.PI, a1 = Math.PI + ((i + 0.55) / 36) * Math.PI;
+        g.beginPath(); g.moveTo(cx, cy);
+        g.arc(cx, cy, 900, a0, a1); g.closePath();
+        g.fillStyle = i % 2 ? 'rgba(178,26,36,.85)' : 'rgba(96,8,16,.85)';
+        g.fill();
+      }
+      var grad = g.createRadialGradient(cx, cy, 60, cx, cy, 700);
+      grad.addColorStop(0, 'rgba(0,0,0,0)'); grad.addColorStop(1, 'rgba(0,0,0,.35)');
+      g.fillStyle = grad; g.fillRect(0, 0, 1024, 512);
+      g.beginPath(); g.arc(cx, 218, 118, 0, Math.PI * 2);
+      g.fillStyle = '#0d0906'; g.fill();
+      g.lineWidth = 7; g.strokeStyle = '#c9a86a'; g.stroke();
+      g.beginPath(); g.arc(cx, 218, 104, 0, Math.PI * 2);
+      g.lineWidth = 2; g.strokeStyle = 'rgba(201,168,106,.6)'; g.stroke();
+      g.fillStyle = '#e6cf9a';
+      g.font = '900 104px Georgia, serif';
+      g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.fillText('JOY', cx, 208);
+      g.font = '600 30px Georgia, serif';
+      g.fillStyle = '#c9a86a';
+      g.fillText('E S L A V A', cx, 292);
+      var tex = new THREE.CanvasTexture(c);
+      try { if (THREE.SRGBColorSpace) tex.colorSpace = THREE.SRGBColorSpace; else tex.encoding = THREE.sRGBEncoding; } catch (e) {}
+      tex.anisotropy = 4;
+      return tex;
+    }
+    var wall = new THREE.Mesh(
+      new THREE.BoxGeometry(13.6, 5.6, 0.3),
+      [ MAT.stage, MAT.stage, MAT.stage, MAT.stage,
+        new THREE.MeshBasicMaterial({ map: stageWallTexture() }),
+        MAT.stage ]
+    );
+    wall.position.set(0, TOP + 2.8, -9.42);
+    world.add(wall);
+
+    /* ---- cabina DEEJAY semicircular dorada, bajo el escenario ---- */
+    var booth = new THREE.Group();
+    var boothBody = new THREE.Mesh(
+      new THREE.CylinderGeometry(1.75, 1.75, 1.05, 40, 1, false, 0, Math.PI),
+      MAT.gold
+    );
+    boothBody.rotation.y = -Math.PI / 2;
+    boothBody.castShadow = true;
+    var boothBack = new THREE.Mesh(new THREE.BoxGeometry(3.5, 1.05, 0.1), MAT.goldDark);
+    boothBack.position.z = -0.02;
+    var boothTop = new THREE.Mesh(new THREE.BoxGeometry(3.56, 0.09, 1.86), MAT.goldDark);
+    boothTop.position.y = 0.57;
+    booth.add(boothBody); booth.add(boothBack); booth.add(boothTop);
+    booth.position.set(0, TOP + 0.53, -5.15);
+    world.add(booth);
+
+    /* ---- pista central ---- */
+    var pista = new THREE.Mesh(new THREE.BoxGeometry(4.8, 0.14, 8.6), MAT.pista);
+    pista.position.set(0, TOP + 0.07, 0.2);
+    pista.receiveShadow = true;
+    world.add(pista);
+    var pistaTrim = new THREE.Mesh(new THREE.BoxGeometry(5.15, 0.05, 8.95), MAT.goldDark);
+    pistaTrim.position.set(0, TOP + 0.02, 0.2);
+    world.add(pistaTrim);
+
+    /* ---- barras de la planta baja, a los lados del escenario ---- */
+    function bar(x, y, z, rotY, len){
+      var grp = new THREE.Group();
+      var body = new THREE.Mesh(new THREE.BoxGeometry(len, 1.02, 0.66), MAT.bar);
+      body.castShadow = true;
+      var top = new THREE.Mesh(new THREE.BoxGeometry(len + 0.14, 0.09, 0.8), MAT.gold);
+      top.position.y = 0.56;
+      grp.add(body); grp.add(top);
+      grp.position.set(x, y + 0.51, z);
+      grp.rotation.y = rotY || 0;
+      world.add(grp);
+      return grp;
+    }
+    bar(-7.05, TOP, -6.4, Math.PI / 2, 2.9);
+    bar(7.05, TOP, -6.4, Math.PI / 2, 2.9);
+
+    /* ============ PLANTAS 1 Y 2: BALCONES OVALADOS SOBRE LA PISTA ====
+       Las plantas altas son balcones ovalados que rodean la pista: una
+       sola losa curva por planta, abierta hacia el escenario, que une
+       los laterales y el anfiteatro del fondo. La Planta 1 va pegada a
+       la pista y la Planta 2, más alta y más hacia fuera, como en el
+       plano anotado de la sala. Sin vallas ni barandillas entre
+       reservados: la losa va corrida, solo con un remate dorado bajo
+       (0,08) pegado al canto, que marca el borde sin separar mesas. */
+    var L1 = 3.3;  /* cota de la Planta 1 */
+    var L2 = 6.1;  /* cota de la Planta 2 */
+
+    /* pared curva del fondo, siguiendo el óvalo de arriba abajo */
+    function curvedWall(rx, rz, cz, y0, h, mat, thetaStart, thetaLen){
+      var geo = new THREE.CylinderGeometry(1, 1, h, 48, 1, true, thetaStart, thetaLen);
+      var m = new THREE.Mesh(geo, mat);
+      m.scale.set(rx, 1, rz);
+      m.position.set(0, y0 + h / 2, cz);
+      m.material = mat;
+      world.add(m);
+      return m;
+    }
+    var wallMatDS = MAT.wall.clone(); wallMatDS.side = THREE.DoubleSide;
+    /* theta 0 mira al sur (+Z): el segmento -PI/2..PI/2 es la mitad sur */
+    curvedWall(7.62, 6.62, 2.0, 0, 8.8, wallMatDS, -Math.PI / 2, Math.PI);
+    /* franjas doradas curvas que marcan cada nivel en la pared del fondo */
+    [L1, L2].forEach(function(y){
+      var stripMat = MAT.gold.clone(); stripMat.side = THREE.DoubleSide;
+      curvedWall(7.58, 6.58, 2.0, y - 0.02, 0.09, stripMat, -Math.PI / 2, Math.PI);
+    });
+
+    /* puntos de una losa ovalada en U: borde interior (pegado a la pista),
+       curva ovalada al fondo y borde exterior siguiendo el óvalo mayor.
+       northZ es el extremo abierto hacia el escenario. */
+    function ovalBalconyPoints(innerRx, innerRz, innerCz, outerRx, outerRz, outerCz, northZ){
+      var pts = [];
+      var i, a, steps = 30;
+      pts.push([innerRx, northZ]);
+      pts.push([innerRx, innerCz]);
+      for (i = 1; i <= steps; i++) {           /* curva interior, de este a oeste por el sur */
+        a = (i / steps) * Math.PI;
+        pts.push([innerRx * Math.cos(a), innerCz + innerRz * Math.sin(a)]);
+      }
+      pts.push([-innerRx, northZ]);
+      pts.push([-outerRx, northZ]);
+      pts.push([-outerRx, outerCz]);
+      for (i = steps - 1; i >= 0; i--) {       /* curva exterior, de oeste a este por el sur */
+        a = (i / steps) * Math.PI;
+        pts.push([outerRx * Math.cos(a), outerCz + outerRz * Math.sin(a)]);
+      }
+      pts.push([outerRx, northZ]);
+      return pts;
+    }
+    function ovalBalcony(topY, innerRx, innerRz, innerCz, outerRx, outerRz, outerCz){
+      /* losa corrida del balcón, sin ninguna valla encima */
+      extrudeSlab(
+        ovalBalconyPoints(innerRx, innerRz, innerCz, outerRx, outerRz, outerCz, -4.9),
+        topY, 0.35, MAT.tier
+      );
+      /* remate dorado bajo y pegado al canto interior: marca el borde
+         del balcón sin levantar ninguna valla entre reservados */
+      extrudeSlab(
+        ovalBalconyPoints(innerRx, innerRz, innerCz, innerRx + 0.2, innerRz + 0.2, innerCz, -4.9),
+        topY + 0.07, 0.07, MAT.gold
+      );
+    }
+    ovalBalcony(L1, 2.50, 5.3, 0.4, 6.0, 7.9, 0.6);   /* Planta 1 · códigos 1xx */
+    ovalBalcony(L2, 5.30, 6.6, 0.5, 7.55, 8.0, 0.5);   /* Planta 2 · códigos 2xx */
+
+    /* Sin columnas ni escaleras visibles: los balcones quedan limpios
+       y se entiende que a las plantas de arriba se puede subir. */
+
+    /* ---- etiquetas ---- */
+    function makeLabel(text, scale){
+      var fs = 92, pad = 30;
+      var meas = document.createElement('canvas').getContext('2d');
+      meas.font = '700 ' + fs + 'px Cinzel, Georgia, serif';
+      var w = Math.ceil(meas.measureText(text).width) + pad * 2;
+      var c = document.createElement('canvas'); c.width = w; c.height = fs + pad * 2;
+      var g = c.getContext('2d');
+      g.font = '700 ' + fs + 'px Cinzel, Georgia, serif';
+      g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.shadowColor = 'rgba(0,0,0,.9)'; g.shadowBlur = 16;
+      g.fillStyle = '#f5efe6';
+      g.fillText(text, w / 2, c.height / 2 + 4);
+      var tex = new THREE.CanvasTexture(c);
+      try { if (THREE.SRGBColorSpace) tex.colorSpace = THREE.SRGBColorSpace; else tex.encoding = THREE.sRGBEncoding; } catch (e) {}
+      var sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, depthWrite: false }));
+      var h = scale || 0.62;
+      sp.scale.set(h * (w / c.height), h, 1);
+      return sp;
+    }
+    /* En el móvil las etiquetas van más grandes: a la distancia de la
+       vista general, con el tamaño de escritorio se leían demasiado
+       pequeñas en la pantalla del teléfono. */
+    var labelMul = isMobile ? 1.3 : 1;
+    function label(text, x, y, z, scale){
+      var sp = makeLabel(text, (scale || 0.62) * labelMul);
+      sp.position.set(x, y, z);
+      world.add(sp);
+      return sp;
+    }
+    label('ESCENARIO', 0, TOP + 6.35, -9.2, 0.85);
+    label('DEEJAY', 0, TOP + 2.05, -5.15, 0.55);
+    label('PISTA', 0, TOP + 1.65, 0.2, 0.8);
+    label('PLANTA BAJA', 0, TOP + 1.5, 5.05, 0.5);
+    label('PLANTA 1 · BALCÓN · 1XX', -4.05, L1 + 1.85, -2.4, 0.55);
+    label('PLANTA 2 · BALCÓN · 2XX', 5.9, L2 + 1.85, -2.4, 0.55);
+    label('PLANTA 1 · ANFITEATRO · 1XX', -4.6, L1 + 2.6, 5.0, 0.6);
+    label('PLANTA 2 · ANFITEATRO · 2XX', -4.6, L2 + 2.6, 5.0, 0.6);
+    label('BARRA', -7.05, TOP + 1.9, -6.4, 0.5);
+    label('BARRA', 7.05, TOP + 1.9, -6.4, 0.5);
+
+    /* ---- mesas según el plano oficial ---- */
+    /* [x, z, cotaBase, rotY, forma] · forma: 'box' | 'chill' | 'round' | 'ghost' */
+    var POS = {
+      /* escenario (naranja), sobre la tarima · [x, z, cota, rotY, forma] */
+      'ESC 01': [-5.90, -6.85, STAGE, 1.5708, 'box'],
+      'ESC 02': [-5.90, -8.65, STAGE, 1.5708, 'box'],
+      'ESC 03': [-3.40, -8.70, STAGE, 0, 'box'],
+      'ESC 04': [0.00, -8.70, STAGE, 0, 'box'],
+      'ESC 05': [3.40, -8.70, STAGE, 0, 'box'],
+      'ESC 06': [5.90, -8.65, STAGE, 1.5708, 'box'],
+      'ESC 07': [5.90, -6.85, STAGE, 1.5708, 'box'],
+      /* pista (rojo): 01-04 junto a la cabina, 05-06 en la entrada */
+      'PISTA 01': [-5.00, -5.15, TOP, 0, 'box'],
+      'PISTA 02': [-2.90, -5.15, TOP, 0, 'box'],
+      'PISTA 03': [2.90, -5.15, TOP, 0, 'box'],
+      'PISTA 04': [5.00, -5.15, TOP, 0, 'box'],
+      'PISTA 05 Entrada': [-1.15, 5.25, TOP, 0, 'box'],
+      'PISTA 06 Entrada': [1.15, 5.25, TOP, 0, 'box'],
+      /* Planta 1 · palcos (balcón interior): fila interior separada de
+         la barandilla y mesas repartidas a lo largo del balcón, con
+         aire entre ellas y escalonadas respecto a la fila VIP */
+      'PALCO 100': [-3.25, -3.75, L1, 1.5708, 'box'],
+      'PALCO 101': [-3.25, -1.45, L1, 1.5708, 'box'],
+      'PALCO 102': [-3.25, 0.85, L1, 1.5708, 'box'],
+      'PALCO 103': [-3.25, 3.05, L1, 1.5708, 'box'],
+      'PALCO 107': [3.25, -2.55, L1, 1.5708, 'box'],
+      'PALCO 105': [3.25, 1.95, L1, 1.5708, 'box'],
+      /* Planta 1 · VIP y Ghost 1 (mixto: VIP 108 en Planta 1, VIP 209 encima) */
+      'VIP 101': [-4.75, -2.60, L1, 1.5708, 'box'],
+      'VIP 103': [-4.75, 1.95, L1, 1.5708, 'box'],
+      'VIP 103 Chill': [-3.85, 4.95, L1, 0, 'chill'],
+      'VIP 105': [4.75, 0.55, L1, 1.5708, 'box'],
+      'VIP 104 Chill': [3.85, 4.95, L1, 0, 'chill'],
+      'VIP 107': [5.10, -4.05, L1, 1.5708, 'box'],
+      'VIP 108': [4.75, -2.35, L1, 1.5708, 'box'],
+      'GHOST 1': [3.45, -4.05, L1, 0, 'ghost'],
+      /* Planta 1 · Anfiteatro 1 (redondas, siguiendo la curva ovalada) */
+      'ANF 101': [-3.35, 6.45, L1, 0, 'round'],
+      'ANF 102': [-1.18, 7.25, L1, 0, 'round'],
+      'ANF 103': [1.18, 7.25, L1, 0, 'round'],
+      'ANF 104': [3.35, 6.45, L1, 0, 'round'],
+      /* Planta 2 · palcos (balcón exterior, siguiendo la curva): la
+         fila interior se separa de la barandilla y cada mesa lleva
+         aire a los lados; la fila VIP va escalonada respecto a esta */
+      'PALCO 201': [-5.95, -2.60, L2, 1.5708, 'box'],
+      'PALCO 202': [-5.95, -0.45, L2, 1.5708, 'box'],
+      'PALCO 203': [-5.80, 1.95, L2, -1.379, 'box'],
+      'PALCO 204 Izquierda': [-5.15, 4.10, L2, -1.139, 'box'],
+      'PALCO 207': [5.95, -1.75, L2, 1.5708, 'box'],
+      'PALCO 206': [5.95, 0.25, L2, 1.5708, 'box'],
+      'PALCO 205': [5.80, 2.15, L2, -1.762, 'box'],
+      'PALCO 204 Derecha': [5.15, 4.10, L2, -2.003, 'box'],
+      /* Planta 2 · VIP: fila exterior separada de la pared, repartida
+         a lo largo del balcón sin pegarse a la fila de palcos */
+      'VIP 201': [-7.02, -1.50, L2, 1.5708, 'box'],
+      'VIP 202': [-6.92, 2.05, L2, -1.392, 'box'],
+      'VIP 203': [-6.30, 4.10, L2, -1.139, 'box'],
+      'VIP 209': [5.90, -3.30, L2, 1.5708, 'box'],
+      'VIP 207': [7.02, -2.85, L2, 1.5708, 'box'],
+      'VIP 208': [7.02, -1.15, L2, 1.5708, 'box'],
+      'VIP 206': [7.02, 0.55, L2, 1.5708, 'box'],
+      'VIP 205': [6.92, 2.25, L2, -1.750, 'box'],
+      'VIP 204': [6.30, 4.10, L2, -2.003, 'box'],
+      /* Planta 2 · zonas Ghost, al fondo norte de cada lateral */
+      'GHOST 3': [-6.75, -4.42, L2, 0, 'ghost'],
+      'GHOST 2': [6.75, -4.42, L2, 0, 'ghost'],
+      /* Planta 2 · Anfiteatro 2 (redondas, sobre el balcón superior) */
+      'ANF 201': [-3.55, 6.45, L2, 0, 'round'],
+      'ANF 202': [-1.28, 7.55, L2, 0, 'round'],
+      'ANF 203': [1.28, 7.55, L2, 0, 'round'],
+      'ANF 204': [3.55, 6.45, L2, 0, 'round']
+    };
+
+    var tableMeshes = {}; /* code -> {group, mats:[{mat, emissive, eInt}]} */
+    var hitMeshes = []; /* solo las 54 mesas: el raycasting va contra esta lista */
+    function buildTable(t){
+      var p = POS[t.code];
+      if (!p) return;
+      var color = parseInt(t.zone.color.slice(1), 16);
+      var grp = new THREE.Group();
+      var mats = [];
+      function reg(m){ mats.push({ mat: m, e: m.emissive.getHex(), i: m.emissiveIntensity }); return m; }
+      if (p[4] === 'round') {
+        var cyl = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.5, 0.42, 0.55, 24),
+          reg(std(color, 0.4, 0.55, color, 0.12))
+        );
+        cyl.position.y = 0.28; cyl.castShadow = true;
+        var cylTop = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.56, 0.56, 0.07, 24),
+          reg(std(0x2a2016, 0.4, 0.4, color, 0.06))
+        );
+        cylTop.position.y = 0.59;
+        grp.add(cyl); grp.add(cylTop);
+      } else if (p[4] === 'ghost') {
+        var pad = new THREE.Mesh(
+          new THREE.BoxGeometry(1.45, 0.1, 1.05),
+          reg(std(color, 0.7, 0.1, color, 0.05))
+        );
+        pad.position.y = 0.05; pad.receiveShadow = true;
+        var seatA = new THREE.Mesh(new THREE.BoxGeometry(0.54, 0.34, 0.38), reg(std(color, 0.7, 0.1, color, 0.05)));
+        seatA.position.set(-0.36, 0.27, 0.24); seatA.castShadow = true;
+        var seatB = new THREE.Mesh(new THREE.BoxGeometry(0.54, 0.34, 0.38), reg(std(color, 0.7, 0.1, color, 0.05)));
+        seatB.position.set(0.36, 0.27, -0.24); seatB.castShadow = true;
+        grp.add(pad); grp.add(seatA); grp.add(seatB);
+      } else if (p[4] === 'chill') {
+        var chillBody = new THREE.Mesh(
+          new THREE.BoxGeometry(1.55, 0.5, 0.72),
+          reg(std(color, 0.45, 0.35, color, 0.1))
+        );
+        chillBody.position.y = 0.25; chillBody.castShadow = true;
+        var chillTop = new THREE.Mesh(
+          new THREE.BoxGeometry(1.65, 0.09, 0.82),
+          reg(std(0x2a2016, 0.4, 0.4, color, 0.06))
+        );
+        chillTop.position.y = 0.54;
+        grp.add(chillBody); grp.add(chillTop);
+      } else {
+        var bodyM = new THREE.Mesh(
+          new THREE.BoxGeometry(1.0, 0.52, 0.62),
+          reg(std(color, 0.45, 0.35, color, 0.1))
+        );
+        bodyM.position.y = 0.26; bodyM.castShadow = true;
+        var topM = new THREE.Mesh(
+          new THREE.BoxGeometry(1.1, 0.09, 0.72),
+          reg(std(0x2a2016, 0.4, 0.4, color, 0.06))
+        );
+        topM.position.y = 0.56;
+        grp.add(bodyM); grp.add(topM);
+      }
+      grp.position.set(p[0], p[2], p[1]);
+      grp.rotation.y = p[3] || 0;
+      var footScale = p[2] === L2 ? 0.78 : (p[2] === L1 ? 0.84 : 1);
+      if (p[4] === 'ghost') footScale *= 0.85;
+      grp.scale.set(footScale, 1, footScale);
+      grp.userData.code = t.code;
+      grp.traverse(function(o){ o.userData.code = t.code; if (o.isMesh) hitMeshes.push(o); });
+      world.add(grp);
+      tableMeshes[t.code] = { group: grp, mats: mats, baseY: p[2] };
+    }
+    ALL.forEach(buildTable);
+
+    function paintSelection(){
+      Object.keys(tableMeshes).forEach(function(code){
+        var rec = tableMeshes[code];
+        var on = !!selected[code];
+        rec.mats.forEach(function(r){
+          if (on) { r.mat.emissive.setHex(0xffe9a8); r.mat.emissiveIntensity = 0.85; }
+          else { r.mat.emissive.setHex(r.e); r.mat.emissiveIntensity = r.i; }
+        });
+        rec.group.position.y = rec.baseY + (on ? 0.16 : 0);
+      });
+    }
+    onSelectionChange = paintSelection;
+    paintSelection();
+
+    /* ---- picking: clic (sin arrastrar) y tooltip al pasar ---- */
+    var raycaster = new THREE.Raycaster();
+    var pointer = new THREE.Vector2();
+    var downX = 0, downY = 0;
+    function castAt(ev){
+      var r = renderer.domElement.getBoundingClientRect();
+      pointer.x = ((ev.clientX - r.left) / r.width) * 2 - 1;
+      pointer.y = -((ev.clientY - r.top) / r.height) * 2 + 1;
+      raycaster.setFromCamera(pointer, camera);
+      var hits = raycaster.intersectObjects(hitMeshes, false);
+      for (var i = 0; i < hits.length; i++) {
+        var code = hits[i].object.userData && hits[i].object.userData.code;
+        if (code) return code;
+      }
+      return null;
+    }
+    renderer.domElement.addEventListener('pointerdown', function(ev){ downX = ev.clientX; downY = ev.clientY; });
+    renderer.domElement.addEventListener('pointerup', function(ev){
+      if (Math.abs(ev.clientX - downX) > 6 || Math.abs(ev.clientY - downY) > 6) return;
+      var code = castAt(ev);
+      if (code) {
+        toggleTable(code);
+        var ficha = document.getElementById('sala3dFicha');
+        if (ficha) {
+          var rec = null;
+          ALL.forEach(function(t){ if (t.code === code) rec = t; });
+          ficha.innerHTML = '';
+          var b = document.createElement('b'); b.textContent = code + (rec ? ' · ' + rec.zone.name : '');
+          ficha.appendChild(b);
+          ficha.appendChild(document.createElement('br'));
+          ficha.appendChild(document.createTextNode((selected[code] ? 'Elegida. ' : 'Quitada de tu selección. ') + 'Mesas por WhatsApp: dinos fecha y personas y te confirmamos disponibilidad y condiciones. '));
+          var a = document.createElement('a');
+          a.textContent = 'Cerrar esta mesa por WhatsApp';
+          a.href = 'https://wa.me/34658275490?text=' + encodeURIComponent('Hola, quiero la mesa ' + code + (rec ? ' (' + rec.zone.name + ')' : '') + ' en Joy Eslava. Fecha: __. Somos __ personas.');
+          a.target = '_blank'; a.rel = 'noopener noreferrer';
+          ficha.appendChild(a);
+          ficha.hidden = false;
+        }
+      }
+    });
+    if (finePointer) {
+      var ultimoHover = 0;
+      renderer.domElement.addEventListener('pointermove', function(ev){
+        if (ev.pointerType && ev.pointerType !== 'mouse') return;
+        var ahora = performance.now();
+        if (ahora - ultimoHover < 50) return;
+        ultimoHover = ahora;
+        var code = castAt(ev);
+        if (code) {
+          var r = container.getBoundingClientRect();
+          tip.textContent = code + (selected[code] ? ' · elegida' : '');
+          tip.style.left = (ev.clientX - r.left) + 'px';
+          tip.style.top = (ev.clientY - r.top) + 'px';
+          tip.style.display = 'block';
+          renderer.domElement.style.cursor = 'pointer';
+        } else {
+          tip.style.display = 'none';
+          renderer.domElement.style.cursor = '';
+        }
+      });
+    }
+    renderer.domElement.addEventListener('pointerleave', function(){ tip.style.display = 'none'; });
+
+    /* ---- tamaño y bucle ---- */
+    function resize(){
+      var w = container.clientWidth, h = container.clientHeight;
+      if (!w || !h) return;
+      renderer.setSize(w, h);
+      camera.aspect = w / h;
+      /* En pantallas estrechas (el móvil en vertical) se abre el campo
+         vertical para conservar el horizontal de la vista de escritorio:
+         la sala entera cabe en el encuadre, sin recortes laterales del
+         modelo ni de sus etiquetas. */
+      if (camera.aspect >= 1.6) camera.fov = 42;
+      else {
+        var tanH = Math.tan(21 * Math.PI / 180) * 1.6 / camera.aspect;
+        camera.fov = Math.min(72, 2 * Math.atan(tanH) * 180 / Math.PI);
+      }
+      camera.updateProjectionMatrix();
+    }
+    if (window.ResizeObserver) new ResizeObserver(resize).observe(container);
+    window.addEventListener('resize', resize);
+    window.addEventListener('orientationchange', function(){ setTimeout(resize, 120); });
+    resize();
+    setTimeout(resize, 300);
+
+    var visible = true, rafId = null, fpsFrames = 0, fpsDesde = 0, dprBajado = false;
+    function loop(){
+      rafId = null;
+      if (!visible || document.hidden) return; /* pausa total fuera de vista u oculta */
+      rafId = requestAnimationFrame(loop);
+      try {
+        var ahoraFps = performance.now();
+        if (!fpsDesde) fpsDesde = ahoraFps;
+        fpsFrames++;
+        if (!dprBajado && ahoraFps - fpsDesde >= 2000) {
+          if (fpsFrames / ((ahoraFps - fpsDesde) / 1000) < 30) {
+            dprBajado = true;
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.25));
+            renderer.shadowMap.enabled = false;
+            resize();
+          }
+          fpsFrames = 0; fpsDesde = ahoraFps;
+        }
+        if (spin) orbit.gTheta += 0.0022; /* giro continuo de 360° alrededor de toda la sala */
+        var k = reduced ? 1 : 0.075;
+        orbit.theta += (orbit.gTheta - orbit.theta) * k;
+        orbit.phi += (orbit.gPhi - orbit.phi) * k;
+        orbit.radius += (orbit.gRadius - orbit.radius) * k;
+        orbit.target.lerp(orbit.gTarget, k);
+        applyOrbit();
+        renderer.render(scene, camera);
+      } catch (e) { /* un frame fallido no detiene el resto de la página */ }
+    }
+    function arrancarLoop(){ if (rafId === null && visible && !document.hidden) rafId = requestAnimationFrame(loop); }
+    if (window.IntersectionObserver) {
+      new IntersectionObserver(function(en){ visible = en[0].isIntersecting; if (visible) arrancarLoop(); }, { threshold: 0.02 }).observe(container);
+    }
+    document.addEventListener('visibilitychange', arrancarLoop);
+    arrancarLoop();
+  }
+})();
+</script><script>
 (function(){
   "use strict";
   /* ===== ES/EN global: un solo texto por apartado, cambia con el botón ===== */
@@ -3030,5 +4275,4 @@
   observer.observe(document.body, { childList: true, subtree: true, characterData: true });
   setLang(lang, false);
 })();
-</script>
-</body></html>
+</script></body></html>
