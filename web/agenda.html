@@ -2497,14 +2497,33 @@
   function shortName(t){
     return t.replace(/^Tardeo Million Dollar Retro$/, 'Million Dollar').replace(/^Domingo La Beata$/, 'La Beata').replace(/ x Joy Eslava$/, '').replace(/ — .*$/, '').replace(/^(Martes|Miércoles|Jueves|Viernes|Sábado|Domingo) Joy Eslava$/, '$1');
   }
+  function eventFlyer(ev, key){
+    var d = keyDate(key), iso = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+    var cards = Array.prototype.slice.call(document.querySelectorAll('#eventGrid .card'));
+    var fallback = '';
+    function norm(t){ return (t || '').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\\s+/g, ' ').trim(); }
+    var wanted = norm(ev.t);
+    for (var i = 0; i < cards.length; i++) {
+      if (cards[i].getAttribute('data-date') !== iso) continue;
+      var img = cards[i].querySelector('.card-img img');
+      if (!img) continue;
+      var titleEl = cards[i].querySelector('h3');
+      var title = norm(titleEl ? titleEl.textContent : '');
+      if (!fallback) fallback = img.getAttribute('src') || img.src;
+      if (title && (title.indexOf(wanted) !== -1 || wanted.indexOf(title) !== -1 || wanted.split(' ').some(function(w){ return w.length > 4 && title.indexOf(w) !== -1; }))) return img.getAttribute('src') || img.src;
+    }
+    return fallback;
+  }
   function flyerCellHTML(ev, key){
-    if (ev.img) return '<span class="cal-flyer"><img src="' + FLY + 'thumb/' + ev.img + '" alt="Flyer de ' + ev.t + '" loading="lazy" decoding="async" /></span>';
+    var src = eventFlyer(ev, key);
+    if (src) return '<span class="cal-flyer"><img src="' + src + '" alt="Flyer de ' + ev.t + '" loading="lazy" decoding="async" /></span>';
     return '<span class="cal-noflyer" aria-hidden="true"><span class="nf-joy">Joy</span>'
       + '<span class="nf-name">' + shortName(ev.t) + '</span>'
       + '<span class="nf-day">' + dayLabel(key).split(' de ')[0] + '</span></span>';
   }
-  function flyerRowHTML(ev){
-    if (ev.img) return '<img src="' + FLY + ev.img + '" alt="Flyer de ' + ev.t + '" loading="lazy" decoding="async" />';
+  function flyerRowHTML(ev, key){
+    var src = eventFlyer(ev, key);
+    if (src) return '<img src="' + src + '" alt="Flyer de ' + ev.t + '" loading="lazy" decoding="async" />';
     return '<span class="cal-row-noflyer" aria-hidden="true"><span class="nf-joy">Joy</span>'
       + '<span class="nf-name">' + shortName(ev.t) + '</span></span>';
   }
@@ -2515,7 +2534,7 @@
     var past = keyPast(selectedDay);
     var html = '<h3>' + dayLabel(selectedDay) + (isFest ? ' · <span class="fest-name">' + (selectedDay === 'd24' ? 'Nochebuena' : 'Nochevieja') + '</span>' : '') + (past ? ' · <span class="fest-name">ya celebrada</span>' : '') + '</h3><div class="cal-rows">';
     evs.forEach(function(ev){
-      var inner = flyerRowHTML(ev)
+      var inner = flyerRowHTML(ev, selectedDay)
         + '<span class="cal-row-in"><strong>' + ev.t + '</strong><span>desde las ' + ev.h + (selectedDay === 'd24' ? ' · noche del 24 al 25' : selectedDay === 'd31' ? ' · noche del 31 al 1' : selectedDay === 'j1' ? ' · noche del 1 al 2' : selectedDay === 'j7' ? ' · noche del 7 al 8' : '') + '</span></span>'
         + (past ? '<span class="cal-row-go past-go">Ya celebrada</span>' : '<span class="cal-row-go">Comprar entrada →</span>');
       html += past
