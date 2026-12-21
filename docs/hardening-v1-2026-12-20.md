@@ -49,3 +49,5 @@ La exportación original de `web-real-bloques/` permanece intacta. Esta versión
 
 - Se amplió la navegación con páginas de Diseño tu noche/Pase privado, Carta e Información (normas, ubicación, FAQ y legal). Agenda tiene salto visible a calendario; Sala enlaza fotos y vídeos; VIP enlaza el plano oficial y el plano 2D. La portada mantiene los cuatro destinos principales y ofrece los accesos secundarios debajo.
 - La vista previa local incluye las 28 piezas de vídeo, por lo que los botones no quedan apuntando a recursos ausentes.
+
+- Pase privado: `plan.html` incorpora las sesiones futuras de Agenda como fuente de datos; antes el selector quedaba vacío al no existir `#eventGrid` en esa página.
