@@ -199,3 +199,15 @@
 10. Limpieza @joyeslavareservas a ritmo seguro y likes manuales, sin automatizar ni rodear límites.
 11. Edad mínima, titular legal y datos de producción si la web va a dominio propio.
 12. Posts Bad Gyal/bola de disco, reel Match, calendario v5 y ZIP Gemini: guardados hasta que Andres diga.
+
+
+## 21 dic — Radio Joy, móvil y publicación en Netlify
+
+- **Añadido:** 13 temas editoriales en las cinco emisoras y cinco temas en La Ola. En el repositorio se identifican por lote y se distinguen de canciones observadas en sesiones o feeds.
+- **Pulido móvil:** fila de emisoras deslizable, objetivos táctiles de 44 px, reproductor algo más alto y botones de reproducción reordenados. Escritorio conserva el diseño existente.
+- **Verificación:** los scripts inline pasan parseo de sintaxis; la página de radio muestra cinco emisoras con conteos 3/5/4/5/6. Se visitaron portada, agenda, radio, plan, sala, VIP, carta e información en Netlify.
+- **Publicado:** [resonant-jelly-145d69.netlify.app](https://resonant-jelly-145d69.netlify.app/), mediante Netlify Drop. El proyecto sigue privado; no se cambió su visibilidad. El despliegue es manual, no se conecta aún al repo. Las cabeceras `_headers` se incluyeron en el paquete, pero queda comprobarlas en la respuesta HTTP.
+- **IA de Netlify:** el dashboard mostró Google Antigravity (Gemini 3.8 Flash), cuyo agente trabaja con previews. No se usó para esta entrega y no está integrado en la web publicada.
+- **Detalle técnico:** [docs/actualizacion-radio-joy-netlify-2026-12-21.md](docs/actualizacion-radio-joy-netlify-2026-12-21.md).
+
+Esta anotación actualiza el estado de La Ola y de publicación que figuraba en entradas anteriores; esas líneas conservan su valor histórico a la fecha original.
