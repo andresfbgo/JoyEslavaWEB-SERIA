@@ -83,9 +83,9 @@ Idea de Andres, estilo dial de radio de GTA VI: **no es un vídeo**, es una emis
 
 - Fondo: imagen del teatro con palcos y letrero JOY ESLAVA que pasó Andres; dial funcional montado encima con VEHÍCULO/RADIO/ON DEMAND, APAGAR, L1/R1 y nombre de emisora debajo.
 - **5 estaciones** con su logo: Cocoteo FM, BellaqueoLab, Latido Latino, La Ola y La Beata.
-- Canciones con **embed oficial fino de Spotify** (152 px), como pidió Andres («fino como Pa' que retozen»); nada de YouTube en las iniciales. Al añadir, el formulario recomienda Spotify y acepta enlace de compartir, embed y URI `spotify:track:…`.
+- Canciones con **embed oficial de Spotify**: 152 px en escritorio y 168 px en móvil. Al añadir, el formulario recomienda Spotify y acepta enlace de compartir, embed y URI `spotify:track:…`.
 - Se pueden **añadir y borrar canciones por estación** y restablecer listas. Guardado en **localStorage del navegador de cada visitante**, por estación, con migración que no duplica ni borra lo añadido.
-- **Decisión pendiente de Andres**: si las canciones que él añada deben verse para todo el mundo. Vías: (a) Andres dice las canciones y se meten en la web para todos republicando; (b) playlist de Spotify por estación y la web se actualiza sola. Su Spotify está conectado y ya tiene playlist «Joy Eslava».
+- **Decisión pendiente de Andres**: si las canciones que él añada desde su navegador deben verse para todo el mundo. La semilla editorial sí se despliega para todas las personas al actualizar la web; las adiciones manuales siguen en el `localStorage` de cada navegador. Sin integrar Spotify API ni sincronización automática de playlists.
 - Temas base identificados en sesiones y feeds (separados de las sugerencias editoriales):
   - Cocoteo FM: «Todo de Ti» — Rauw Alejandro.
   - BellaqueoLab: «Siente el Boom» — Tito El Bambino ft. Randy; «Pa' que retozen» — Tego Calderón; «Como Antes» — Yandel ft. Wisin.
@@ -1945,3 +1945,13 @@ Si Andres decide salir del enlace con marca de Muse a hosting propio:
 ### 35.17 Frase de control para quien continúe
 
 Si un cambio toca enlaces, datos, embeds, almacenamiento o terceros, no basta con que «se vea bien»: hay que decir qué destino abre, qué dato guarda, qué dominio nuevo contacta, qué pasa con entrada maliciosa y cómo se probó en móvil. Si no se puede responder, el cambio no está listo.
+
+
+## 36. Radio Joy y primer despliegue en Netlify — 2026-12-21
+
+- Radio Joy se completó con 13 recomendaciones editoriales de Spotify, marcadas explícitamente como sugerencias y separadas de temas identificados en sesiones/feeds. Se rellenó La Ola con cinco clásicos de synth-pop/pop ochentero.
+- Se mejoró el diseño móvil con fila de emisoras deslizable, scroll-snap, blancos táctiles mínimos de 44 px y reproductor/controles reordenados.
+- El lote de música se integra una sola vez en las listas locales antiguas y no reaparece tras borrarse. El detalle técnico y los IDs están en [docs/actualizacion-radio-joy-netlify-2026-12-21.md](docs/actualizacion-radio-joy-netlify-2026-12-21.md).
+- La web se desplegó por Netlify Drop en `https://resonant-jelly-145d69.netlify.app/`. El proyecto continúa privado y el deploy es manual; el repo no está conectado a despliegue continuo. La captura del archivo `web/_headers` en el paquete no se considera prueba de que cada cabecera esté activa hasta comprobar una respuesta HTTP.
+- En el dashboard de Netlify se observó el agente Google Antigravity (Gemini 3.8 Flash). Es una herramienta del panel y no un chatbot incorporado a la web.
+- La nota técnica lista las rutas verificadas, límites de pruebas y procedimiento de carga. La rama de código es `codex/hardening-radio-chat`; no equivale a que el PR #1 esté fusionado en `main`.
